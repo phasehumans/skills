@@ -1,6 +1,6 @@
 {
   "name": "@trydecember/skills",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Skills, plugins and connections for coding agents.",
   "homepage": "https://trydecember.com/docs/skills",
   "bugs": {
@@ -20,8 +20,9 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "vendor": "node scripts/vendor.mjs",
+    "build": "node scripts/build.ts",
+    "vendor": "node scripts/vendor.ts",
+    "typecheck": "tsc",
     "test": "node --test"
   },
   "author": "Chetan Sonawane <team@trydecember.com>",
@@ -30,5 +31,12 @@
     "type": "git",
     "url": "git+https://github.com/phasehumans/skills.git"
   },
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
 }

@@ -15,8 +15,10 @@ If the project has axe, Lighthouse or a lint plugin for this, run it. If not, go
 For colours, use the helper. It is relative to this skill's folder:
 
 ```bash
-node scripts/contrast.mjs "#9A9998" "#1D1D1D"
+bun scripts/contrast.mts "#9A9998" "#1D1D1D"
 ```
+
+Without Bun, use `node` 22.18 or newer in the same way.
 
 Text needs 4.5:1. Large text (24 px, or 19 px bold), icons and borders that carry meaning need 3:1.
 

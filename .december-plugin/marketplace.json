@@ -131,8 +131,8 @@
     },
     {
       "name": "builders",
-      "description": "Make skills and MCP servers",
-      "version": "1.0.0",
+      "description": "Make skills and improve them",
+      "version": "1.1.0",
       "author": {
         "name": "December"
       },
@@ -404,7 +404,7 @@
     {
       "name": "frontend",
       "description": "Design, browser tests, accessibility",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "December"
       },
@@ -565,6 +565,25 @@
         "./skills/productivity/to-questionnaire",
         "./skills/productivity/wait-what",
         "./skills/productivity/writing-for-agents"
+      ]
+    },
+    {
+      "name": "mcp-builder",
+      "description": "Plan, write and test an MCP server",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "Skills",
+      "homepage": "https://github.com/anthropics/skills",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills",
+        "sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/mcp-builder"
       ]
     },
     {
@@ -916,7 +935,7 @@
     {
       "name": "sentry",
       "description": "Issues, stack traces and fixes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "December"
       },
@@ -949,13 +968,32 @@
     {
       "name": "slack",
       "description": "Channels, messages and threads",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "Model Context Protocol"
       },
       "category": "Work & chat",
       "homepage": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack",
       "source": "./plugins/slack"
+    },
+    {
+      "name": "slack-gif-creator",
+      "description": "Make animated GIFs for Slack",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "Work & chat",
+      "homepage": "https://github.com/anthropics/skills",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills",
+        "sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/slack-gif-creator"
+      ]
     },
     {
       "name": "splunk",

@@ -1,20 +1,20 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 // Starts one or more servers, waits until each address answers, runs a command, and stops the
 // servers again, also when the command fails.
 //
-//   node with-server.mjs --start "npm run dev" --url http://localhost:3000 [--timeout 60] -- node check.mjs
-import { spawn } from 'node:child_process'
+//   bun with-server.mts --start "npm run dev" --url http://localhost:3000 [--timeout 60] -- bun check.ts
+import { spawn, type ChildProcess } from 'node:child_process'
 
 const args = process.argv.slice(2)
 const split = args.indexOf('--')
 const options = split === -1 ? args : args.slice(0, split)
-const command = split === -1 ? [] : args.slice(split + 1)
-const starts = []
-const urls = []
+const [program, ...programArgs] = split === -1 ? [] : args.slice(split + 1)
+const starts: string[] = []
+const urls: string[] = []
 let timeout = 60
 
-const usage = (problem) => {
-    console.error(`${problem}\nUsage: with-server.mjs --start "<command>" --url <address> [--timeout <seconds>] -- <command>`)
+function usage(problem: string): never {
+    console.error(`${problem}\nUsage: with-server.mts --start "<command>" --url <address> [--timeout <seconds>] -- <command>`)
     process.exit(2)
 }
 
@@ -27,10 +27,10 @@ for (let i = 0; i < options.length; i += 2) {
     else usage(`Unknown option ${options[i]}.`)
 }
 if (starts.length === 0 || urls.length === 0) usage('Give --start and --url.')
-if (command.length === 0) usage('Give a command after --.')
+if (!program) usage('Give a command after --.')
 if (!(timeout > 0)) usage('--timeout must be a number of seconds.')
 
-const answers = async (url) => {
+const answers = async (url: string) => {
     try {
         await fetch(url, { signal: AbortSignal.timeout(2000), redirect: 'manual' })
         return true
@@ -41,12 +41,16 @@ const answers = async (url) => {
 }
 
 const windows = process.platform === 'win32'
-const servers = []
+const servers: ChildProcess[] = []
+let check: ChildProcess | undefined
+// a process that a signal stopped has no exit code
+const ended = (child: ChildProcess) => child.exitCode !== null || child.signalCode !== null
 let output = ''
 
 const stop = () => {
+    if (check && !ended(check)) check.kill('SIGTERM')
     for (const server of servers) {
-        if (server.exitCode !== null || server.pid === undefined) continue
+        if (ended(server) || server.pid === undefined) continue
         try {
             // the whole group: "npm run dev" starts more processes
             if (windows) spawn('taskkill', ['/pid', String(server.pid), '/t', '/f'])
@@ -56,7 +60,7 @@ const stop = () => {
         }
     }
 }
-const finish = (code) => {
+const finish = (code: number) => {
     stop()
     process.exit(code)
 }
@@ -69,7 +73,7 @@ for (const url of urls) {
 
 for (const start of starts) {
     const server = spawn(start, { shell: true, detached: !windows, stdio: ['ignore', 'pipe', 'pipe'] })
-    const keep = (chunk) => (output = (output + chunk).slice(-4000))
+    const keep = (chunk: Buffer) => (output = (output + chunk).slice(-4000))
     server.stdout.on('data', keep)
     server.stderr.on('data', keep)
     servers.push(server)
@@ -78,9 +82,9 @@ for (const start of starts) {
 const end = Date.now() + timeout * 1000
 for (const url of urls) {
     while (!(await answers(url))) {
-        const dead = servers.find((server) => server.exitCode !== null)
+        const dead = servers.find(ended)
         if (dead || Date.now() > end) {
-            console.error(dead ? `A server stopped with code ${dead.exitCode}.` : `${url} did not answer in ${timeout} seconds.`)
+            console.error(dead ? `A server stopped with ${dead.signalCode ?? `code ${dead.exitCode}`}.` : `${url} did not answer in ${timeout} seconds.`)
             console.error(output)
             finish(1)
         }
@@ -88,9 +92,9 @@ for (const url of urls) {
     }
 }
 
-const run = spawn(command[0], command.slice(1), { stdio: 'inherit', shell: windows })
-run.on('error', (error) => {
+check = spawn(program, programArgs, { stdio: 'inherit', shell: windows })
+check.on('error', (error) => {
     console.error(error.message)
     finish(1)
 })
-run.on('exit', (code) => finish(code ?? 1))
+check.on('exit', (code) => finish(code ?? 1))

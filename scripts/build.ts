@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 // Makes .december-plugin/marketplace.json from the plugin folders. Run it after a change.
 //
-//   node scripts/build.mjs           writes the file
-//   node scripts/build.mjs --check   fails when the file is old
+//   node scripts/build.ts           writes the file
+//   node scripts/build.ts --check   fails when the file is old
 import fs from 'node:fs'
 import path from 'node:path'
 
-import { readPlugins, root } from './lib.mjs'
+import { readPlugins, root } from './lib.ts'
 
 const file = path.join(root, '.december-plugin', 'marketplace.json')
 
@@ -34,7 +34,7 @@ const marketplace = {
 const text = `${JSON.stringify(marketplace, null, 2)}\n`
 if (process.argv.includes('--check')) {
     if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text) {
-        console.error('.december-plugin/marketplace.json is old. Run: node scripts/build.mjs')
+        console.error('.december-plugin/marketplace.json is old. Run: node scripts/build.ts')
         process.exit(1)
     }
     console.log('.december-plugin/marketplace.json is up to date.')

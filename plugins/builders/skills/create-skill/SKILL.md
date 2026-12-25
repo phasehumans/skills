@@ -51,10 +51,10 @@ my-skill/
 ## 4. Check the format
 
 ```bash
-node scripts/check-skill.mjs path/to/my-skill
+bun scripts/check-skill.mts path/to/my-skill
 ```
 
-The script is in this skill's folder.
+The script is in this skill's folder. Without Bun, use `node` 22.18 or newer in the same way.
 
 ## 5. Try it
 

@@ -1,0 +1,10 @@
+{
+  "name": "slack-gif-creator",
+  "version": "1.0.0",
+  "description": "Make animated GIFs for Slack",
+  "author": {
+    "name": "Anthropic"
+  },
+  "homepage": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0"
+}

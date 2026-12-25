@@ -13,10 +13,10 @@ Find the start command in `package.json`, the README or `AGENTS.md`. Is it runni
 To start a server only for the check, use the helper. It waits until the address answers, runs your command and stops the server, also when your command fails:
 
 ```bash
-node scripts/with-server.mjs --start "npm run dev" --url http://localhost:3000 -- node check.mjs
+bun scripts/with-server.mts --start "npm run dev" --url http://localhost:3000 -- bun check.ts
 ```
 
-The path is relative to this skill's folder. Give `--start` and `--url` more than once for a front end and a back end.
+The path is relative to this skill's folder. Without Bun, use `node` 22.18 or newer in the same way. Give `--start` and `--url` more than once for a front end and a back end.
 
 ## 2. Choose the browser
 
@@ -32,12 +32,12 @@ The path is relative to this skill's folder. Give `--start` and `--url` more tha
 
 A script to start from:
 
-```js
+```ts
 import { chromium } from 'playwright'
 
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1280, height: 800 } })
-const problems = []
+const problems: string[] = []
 page.on('console', (m) => m.type() === 'error' && problems.push(`console: ${m.text()}`))
 page.on('pageerror', (e) => problems.push(`error: ${e.message}`))
 page.on('response', (r) => r.status() >= 400 && problems.push(`${r.status()} ${r.url()}`))

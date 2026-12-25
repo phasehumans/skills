@@ -1,6 +1,6 @@
 {
   "name": "sentry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Issues, stack traces and fixes",
   "author": {
     "name": "December"
