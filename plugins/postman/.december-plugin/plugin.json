@@ -1,0 +1,9 @@
+{
+  "name": "postman",
+  "version": "1.0.0",
+  "description": "Collections, APIs and tests",
+  "author": {
+    "name": "Postman"
+  },
+  "homepage": "https://github.com/postmanlabs/postman-mcp-server"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Chrome DevTools",
+  "category": "Browsers",
+  "cloudArgs": {
+    "chrome-devtools": [
+      "-y",
+      "chrome-devtools-mcp@latest",
+      "--headless",
+      "--isolated",
+      "--executablePath=/usr/local/bin/chromium",
+      "--chromeArg=--no-sandbox"
+    ]
+  }
+}

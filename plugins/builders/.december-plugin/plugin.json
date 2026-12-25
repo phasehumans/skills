@@ -1,0 +1,10 @@
+{
+  "name": "builders",
+  "version": "1.0.0",
+  "description": "Make skills and MCP servers",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://trydecember.com/docs/skills/",
+  "license": "MIT"
+}

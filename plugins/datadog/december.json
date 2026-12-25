@@ -1,0 +1,16 @@
+{
+  "title": "Datadog",
+  "category": "Monitoring",
+  "keyUrl": "https://docs.datadoghq.com/account_management/personal-access-tokens/",
+  "secrets": [
+    {
+      "name": "DATADOG_ACCESS_TOKEN",
+      "label": "Datadog personal access token"
+    },
+    {
+      "name": "DD_SITE",
+      "label": "Datadog site, e.g. datadoghq.com",
+      "setting": true
+    }
+  ]
+}

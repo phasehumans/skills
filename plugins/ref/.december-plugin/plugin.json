@@ -1,0 +1,9 @@
+{
+  "name": "ref",
+  "version": "1.0.0",
+  "description": "Docs search with less context",
+  "author": {
+    "name": "Ref"
+  },
+  "homepage": "https://github.com/ref-tools/ref-tools-mcp"
+}

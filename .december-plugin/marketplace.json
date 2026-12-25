@@ -1,0 +1,1101 @@
+{
+  "name": "december-official",
+  "owner": {
+    "name": "December",
+    "email": "team@trydecember.com"
+  },
+  "metadata": {
+    "description": "Skills, plugins and connections for coding agents"
+  },
+  "plugins": [
+    {
+      "name": "adyen",
+      "description": "Payments and payment links",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adyen"
+      },
+      "category": "Payments",
+      "homepage": "https://github.com/Adyen/adyen-mcp",
+      "source": "./plugins/adyen"
+    },
+    {
+      "name": "appwrite",
+      "description": "Databases, users and storage",
+      "version": "1.0.0",
+      "author": {
+        "name": "Appwrite"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://appwrite.io/docs/advanced/self-hosting/mcp",
+      "source": "./plugins/appwrite"
+    },
+    {
+      "name": "architecture",
+      "description": "Deep modules and a shared language",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/architecture"
+    },
+    {
+      "name": "argo-cd",
+      "description": "Applications and syncs",
+      "version": "1.0.0",
+      "author": {
+        "name": "Argo Project Labs"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://github.com/argoproj-labs/mcp-for-argocd",
+      "source": "./plugins/argo-cd"
+    },
+    {
+      "name": "aws",
+      "description": "AWS API calls and docs",
+      "version": "1.0.0",
+      "author": {
+        "name": "AWS Labs"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://awslabs.github.io/mcp/servers/aws-api-mcp-server",
+      "source": "./plugins/aws"
+    },
+    {
+      "name": "aws-dynamodb",
+      "description": "DynamoDB data modelling",
+      "version": "1.0.0",
+      "author": {
+        "name": "AWS Labs"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/awslabs/mcp/tree/main/src/dynamodb-mcp-server",
+      "source": "./plugins/aws-dynamodb"
+    },
+    {
+      "name": "aws-lambda",
+      "description": "Run Lambda functions as tools",
+      "version": "1.0.0",
+      "author": {
+        "name": "AWS Labs"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://github.com/awslabs/mcp/tree/main/src/lambda-tool-mcp-server",
+      "source": "./plugins/aws-lambda"
+    },
+    {
+      "name": "axiom",
+      "description": "Logs, traces and APL queries",
+      "version": "1.0.0",
+      "author": {
+        "name": "Axiom"
+      },
+      "category": "Monitoring",
+      "homepage": "https://axiom.co/docs/console/intelligence/mcp-server",
+      "source": "./plugins/axiom"
+    },
+    {
+      "name": "azure",
+      "description": "Azure resources and services",
+      "version": "1.0.0",
+      "author": {
+        "name": "Microsoft"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://github.com/microsoft/mcp/blob/main/docs/Authentication.md",
+      "source": "./plugins/azure"
+    },
+    {
+      "name": "better-stack",
+      "description": "Uptime, logs and incidents",
+      "version": "1.0.0",
+      "author": {
+        "name": "Better Stack"
+      },
+      "category": "Monitoring",
+      "homepage": "https://betterstack.com/docs/getting-started/integrations/mcp/",
+      "source": "./plugins/better-stack"
+    },
+    {
+      "name": "brave-search",
+      "description": "Web and local search",
+      "version": "1.1.0",
+      "author": {
+        "name": "Brave"
+      },
+      "category": "Search & docs",
+      "homepage": "https://github.com/brave/brave-search-mcp-server",
+      "source": "./plugins/brave-search"
+    },
+    {
+      "name": "builders",
+      "description": "Make skills and MCP servers",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/builders"
+    },
+    {
+      "name": "buildkite",
+      "description": "Pipelines, builds and logs",
+      "version": "1.0.0",
+      "author": {
+        "name": "Buildkite"
+      },
+      "category": "Code & CI",
+      "homepage": "https://buildkite.com/docs/apis/mcp-server",
+      "source": "./plugins/buildkite"
+    },
+    {
+      "name": "chrome-devtools",
+      "description": "Debug and profile pages",
+      "version": "1.0.0",
+      "author": {
+        "name": "Google (Chrome DevTools)"
+      },
+      "category": "Browsers",
+      "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/configuration.md",
+      "source": "./plugins/chrome-devtools"
+    },
+    {
+      "name": "chronosphere",
+      "description": "Metrics, logs and traces",
+      "version": "1.0.0",
+      "author": {
+        "name": "Chronosphere (Palo Alto Networks)"
+      },
+      "category": "Monitoring",
+      "homepage": "https://docs-xcor.paloaltonetworks.com/integrate/mcp-server/authenticate",
+      "source": "./plugins/chronosphere"
+    },
+    {
+      "name": "clickhouse",
+      "description": "Analytical SQL queries",
+      "version": "1.0.0",
+      "author": {
+        "name": "ClickHouse"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/ClickHouse/mcp-clickhouse",
+      "source": "./plugins/clickhouse"
+    },
+    {
+      "name": "cloudflare",
+      "description": "Workers, DNS and docs",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cloudflare"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/",
+      "source": "./plugins/cloudflare"
+    },
+    {
+      "name": "cloudinary",
+      "description": "Images, video and assets",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cloudinary"
+      },
+      "category": "Content & email",
+      "homepage": "https://cloudinary.com/documentation/cloudinary_llm_mcp",
+      "source": "./plugins/cloudinary"
+    },
+    {
+      "name": "cockroachdb",
+      "description": "Clusters, schemas and SQL",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cockroach Labs"
+      },
+      "category": "Databases",
+      "homepage": "https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server",
+      "source": "./plugins/cockroachdb"
+    },
+    {
+      "name": "code-quality",
+      "description": "Refactor, explain and security review",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/code-quality"
+    },
+    {
+      "name": "contentful",
+      "description": "Entries, assets and content types",
+      "version": "1.0.0",
+      "author": {
+        "name": "Contentful"
+      },
+      "category": "Content & email",
+      "homepage": "https://github.com/contentful/contentful-mcp-server",
+      "source": "./plugins/contentful"
+    },
+    {
+      "name": "context7",
+      "description": "Current library and framework docs",
+      "version": "1.1.0",
+      "author": {
+        "name": "Upstash"
+      },
+      "category": "Search & docs",
+      "homepage": "https://github.com/upstash/context7",
+      "source": "./plugins/context7"
+    },
+    {
+      "name": "convex",
+      "description": "Tables, functions and logs",
+      "version": "1.0.0",
+      "author": {
+        "name": "Convex"
+      },
+      "category": "Databases",
+      "homepage": "https://docs.convex.dev/ai/convex-mcp-server",
+      "source": "./plugins/convex"
+    },
+    {
+      "name": "corridor",
+      "description": "Code security guardrails",
+      "version": "1.0.0",
+      "author": {
+        "name": "Corridor"
+      },
+      "category": "Code & CI",
+      "homepage": "https://docs.corridor.dev/ide-setup/custom-mcp-servers.md",
+      "source": "./plugins/corridor"
+    },
+    {
+      "name": "datadog",
+      "description": "Logs, metrics and monitors",
+      "version": "1.0.0",
+      "author": {
+        "name": "Datadog"
+      },
+      "category": "Monitoring",
+      "homepage": "https://docs.datadoghq.com/bits_ai/mcp_server/setup/",
+      "source": "./plugins/datadog"
+    },
+    {
+      "name": "dbt",
+      "description": "Models, jobs and semantic layer",
+      "version": "1.0.0",
+      "author": {
+        "name": "dbt Labs"
+      },
+      "category": "AI & data",
+      "homepage": "https://docs.getdbt.com/docs/dbt-ai/setup-remote-mcp",
+      "source": "./plugins/dbt"
+    },
+    {
+      "name": "december",
+      "description": "The skills of every December session",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/december"
+    },
+    {
+      "name": "digitalocean",
+      "description": "Apps, droplets and databases",
+      "version": "1.0.0",
+      "author": {
+        "name": "DigitalOcean"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://github.com/digitalocean-labs/mcp-digitalocean",
+      "source": "./plugins/digitalocean"
+    },
+    {
+      "name": "docx",
+      "description": "Make and edit Word documents",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "Documents",
+      "homepage": "https://github.com/anthropics/skills",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills",
+        "sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/docx"
+      ]
+    },
+    {
+      "name": "dynatrace",
+      "description": "Logs, problems and DQL",
+      "version": "1.0.0",
+      "author": {
+        "name": "Dynatrace"
+      },
+      "category": "Monitoring",
+      "homepage": "https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server",
+      "source": "./plugins/dynatrace"
+    },
+    {
+      "name": "elastic",
+      "description": "Kibana search and analytics",
+      "version": "1.0.0",
+      "author": {
+        "name": "Elastic"
+      },
+      "category": "Monitoring",
+      "homepage": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server",
+      "source": "./plugins/elastic"
+    },
+    {
+      "name": "exa",
+      "description": "Web search and page content",
+      "version": "1.0.0",
+      "author": {
+        "name": "Exa"
+      },
+      "category": "Search & docs",
+      "homepage": "https://docs.exa.ai/reference/exa-mcp",
+      "source": "./plugins/exa"
+    },
+    {
+      "name": "fetch",
+      "description": "Web pages as markdown",
+      "version": "1.0.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Search & docs",
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+      "source": "./plugins/fetch"
+    },
+    {
+      "name": "filesystem",
+      "description": "Read and write allowed folders",
+      "version": "1.0.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Files & memory",
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "source": "./plugins/filesystem"
+    },
+    {
+      "name": "firecrawl",
+      "description": "Scrape, crawl and search the web",
+      "version": "1.1.0",
+      "author": {
+        "name": "Firecrawl"
+      },
+      "category": "Search & docs",
+      "homepage": "https://docs.firecrawl.dev/mcp-server/keyless",
+      "source": "./plugins/firecrawl"
+    },
+    {
+      "name": "frontend",
+      "description": "Design, browser tests, accessibility",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/frontend"
+    },
+    {
+      "name": "github",
+      "description": "Repos, issues and pull requests",
+      "version": "1.2.0",
+      "author": {
+        "name": "GitHub"
+      },
+      "category": "Code & CI",
+      "homepage": "https://github.com/github/github-mcp-server",
+      "source": "./plugins/github"
+    },
+    {
+      "name": "google-maps",
+      "description": "Places, routes and geocoding",
+      "version": "1.0.0",
+      "author": {
+        "name": "Google"
+      },
+      "category": "AI & data",
+      "homepage": "https://developers.google.com/maps/ai/grounding-lite",
+      "source": "./plugins/google-maps"
+    },
+    {
+      "name": "grafana",
+      "description": "Dashboards, alerts and queries",
+      "version": "1.0.0",
+      "author": {
+        "name": "Grafana Labs"
+      },
+      "category": "Monitoring",
+      "homepage": "https://github.com/grafana/mcp-grafana",
+      "source": "./plugins/grafana"
+    },
+    {
+      "name": "heroku",
+      "description": "Apps, dynos and logs",
+      "version": "1.0.0",
+      "author": {
+        "name": "Heroku (Salesforce)"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://github.com/heroku/heroku-mcp-server",
+      "source": "./plugins/heroku"
+    },
+    {
+      "name": "hubspot",
+      "description": "CRM records, notes and tasks",
+      "version": "1.0.0",
+      "author": {
+        "name": "HubSpot"
+      },
+      "category": "Work & chat",
+      "homepage": "https://www.npmjs.com/package/@hubspot/mcp-server",
+      "source": "./plugins/hubspot"
+    },
+    {
+      "name": "hugging-face",
+      "description": "Models, datasets and Spaces",
+      "version": "1.0.0",
+      "author": {
+        "name": "Hugging Face"
+      },
+      "category": "AI & data",
+      "homepage": "https://github.com/huggingface/hf-mcp-server",
+      "source": "./plugins/hugging-face"
+    },
+    {
+      "name": "influxdb",
+      "description": "Time series queries",
+      "version": "1.0.0",
+      "author": {
+        "name": "InfluxData"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/influxdata/influxdb3_mcp_server",
+      "source": "./plugins/influxdb"
+    },
+    {
+      "name": "intercom",
+      "description": "Conversations and contacts",
+      "version": "1.1.0",
+      "author": {
+        "name": "Intercom"
+      },
+      "category": "Work & chat",
+      "homepage": "https://developers.intercom.com/docs/guides/mcp",
+      "source": "./plugins/intercom"
+    },
+    {
+      "name": "linear",
+      "description": "Issues, projects and cycles",
+      "version": "1.1.0",
+      "author": {
+        "name": "Linear"
+      },
+      "category": "Work & chat",
+      "homepage": "https://linear.app/docs/mcp",
+      "source": "./plugins/linear"
+    },
+    {
+      "name": "mailgun",
+      "description": "Send email and stats",
+      "version": "1.0.0",
+      "author": {
+        "name": "Mailgun"
+      },
+      "category": "Content & email",
+      "homepage": "https://github.com/mailgun/mailgun-mcp-server",
+      "source": "./plugins/mailgun"
+    },
+    {
+      "name": "mattpocock-skills",
+      "description": "Skills for real engineering",
+      "version": "1.3.2",
+      "author": {
+        "name": "Matt Pocock"
+      },
+      "category": "Skills",
+      "homepage": "https://github.com/mattpocock/skills",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills",
+        "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/engineering/ask-matt",
+        "./skills/engineering/diagnosing-bugs",
+        "./skills/engineering/grill-with-docs",
+        "./skills/engineering/triage",
+        "./skills/engineering/improve-codebase-architecture",
+        "./skills/engineering/setup-matt-pocock-skills",
+        "./skills/engineering/tdd",
+        "./skills/engineering/to-spec",
+        "./skills/engineering/to-tickets",
+        "./skills/engineering/wayfinder",
+        "./skills/engineering/implement",
+        "./skills/engineering/implement-spec",
+        "./skills/engineering/prototype",
+        "./skills/engineering/research",
+        "./skills/engineering/domain-modeling",
+        "./skills/engineering/codebase-design",
+        "./skills/engineering/code-review",
+        "./skills/engineering/pr",
+        "./skills/engineering/retro",
+        "./skills/engineering/wizard",
+        "./skills/productivity/grill-me",
+        "./skills/productivity/grilling",
+        "./skills/productivity/handoff",
+        "./skills/productivity/teach",
+        "./skills/productivity/to-questionnaire",
+        "./skills/productivity/wait-what",
+        "./skills/productivity/writing-for-agents"
+      ]
+    },
+    {
+      "name": "memory",
+      "description": "A knowledge graph across sessions",
+      "version": "1.0.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Files & memory",
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+      "source": "./plugins/memory"
+    },
+    {
+      "name": "metabase",
+      "description": "BI questions and dashboards",
+      "version": "1.0.0",
+      "author": {
+        "name": "Cognition (community, not Metabase)"
+      },
+      "category": "AI & data",
+      "homepage": "https://www.npmjs.com/package/@cognitionai/metabase-mcp-server",
+      "source": "./plugins/metabase"
+    },
+    {
+      "name": "mongodb",
+      "description": "Documents, collections and Atlas",
+      "version": "1.0.0",
+      "author": {
+        "name": "MongoDB"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "source": "./plugins/mongodb"
+    },
+    {
+      "name": "neo4j",
+      "description": "Cypher graph queries",
+      "version": "1.0.0",
+      "author": {
+        "name": "Neo4j (Labs, neo4j-contrib)"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+      "source": "./plugins/neo4j"
+    },
+    {
+      "name": "neon",
+      "description": "Serverless Postgres branches",
+      "version": "1.0.0",
+      "author": {
+        "name": "Neon"
+      },
+      "category": "Databases",
+      "homepage": "https://neon.com/docs/ai/neon-mcp-server",
+      "source": "./plugins/neon"
+    },
+    {
+      "name": "netlify",
+      "description": "Deploys, sites and forms",
+      "version": "1.0.0",
+      "author": {
+        "name": "Netlify"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://github.com/netlify/netlify-mcp",
+      "source": "./plugins/netlify"
+    },
+    {
+      "name": "new-relic",
+      "description": "NRQL telemetry and alerts",
+      "version": "1.0.0",
+      "author": {
+        "name": "New Relic"
+      },
+      "category": "Monitoring",
+      "homepage": "https://docs.newrelic.com/docs/agentic-ai/mcp/setup/",
+      "source": "./plugins/new-relic"
+    },
+    {
+      "name": "parallel",
+      "description": "Web search and research",
+      "version": "1.0.0",
+      "author": {
+        "name": "Parallel"
+      },
+      "category": "Search & docs",
+      "homepage": "https://docs.parallel.ai/integrations/mcp/search-mcp",
+      "source": "./plugins/parallel"
+    },
+    {
+      "name": "paypal",
+      "description": "Orders, invoices and payments",
+      "version": "1.0.0",
+      "author": {
+        "name": "PayPal"
+      },
+      "category": "Payments",
+      "homepage": "https://developer.paypal.com/tools/mcp-server/",
+      "source": "./plugins/paypal"
+    },
+    {
+      "name": "pdf",
+      "description": "Read, make, merge and fill PDF files",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "Documents",
+      "homepage": "https://github.com/anthropics/skills",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills",
+        "sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/pdf"
+      ]
+    },
+    {
+      "name": "perplexity",
+      "description": "Web search and research",
+      "version": "1.0.0",
+      "author": {
+        "name": "Perplexity"
+      },
+      "category": "Search & docs",
+      "homepage": "https://docs.perplexity.ai/guides/mcp-server",
+      "source": "./plugins/perplexity"
+    },
+    {
+      "name": "planetscale",
+      "description": "MySQL and Postgres databases",
+      "version": "1.1.0",
+      "author": {
+        "name": "PlanetScale"
+      },
+      "category": "Databases",
+      "homepage": "https://planetscale.com/docs/connect/mcp/service-tokens",
+      "source": "./plugins/planetscale"
+    },
+    {
+      "name": "planning",
+      "description": "From an idea to a spec and tickets",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/planning"
+    },
+    {
+      "name": "playwright",
+      "description": "Browser actions and page tests",
+      "version": "1.2.0",
+      "author": {
+        "name": "Microsoft"
+      },
+      "category": "Browsers",
+      "homepage": "https://github.com/microsoft/playwright-mcp",
+      "source": "./plugins/playwright"
+    },
+    {
+      "name": "postgres",
+      "description": "Read-only queries and schema",
+      "version": "1.2.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Databases",
+      "homepage": "https://www.npmjs.com/package/@modelcontextprotocol/server-postgres",
+      "source": "./plugins/postgres"
+    },
+    {
+      "name": "posthog",
+      "description": "Product analytics and flags",
+      "version": "1.0.0",
+      "author": {
+        "name": "PostHog"
+      },
+      "category": "Monitoring",
+      "homepage": "https://posthog.com/docs/model-context-protocol/faq",
+      "source": "./plugins/posthog"
+    },
+    {
+      "name": "postman",
+      "description": "Collections, APIs and tests",
+      "version": "1.0.0",
+      "author": {
+        "name": "Postman"
+      },
+      "category": "Code & CI",
+      "homepage": "https://github.com/postmanlabs/postman-mcp-server",
+      "source": "./plugins/postman"
+    },
+    {
+      "name": "pptx",
+      "description": "Make and edit slide decks",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "Documents",
+      "homepage": "https://github.com/anthropics/skills",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills",
+        "sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/pptx"
+      ]
+    },
+    {
+      "name": "productivity",
+      "description": "Learn, write and set things up",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/productivity"
+    },
+    {
+      "name": "pull-requests",
+      "description": "Reviews, red checks and conflicts",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Skills",
+      "homepage": "https://trydecember.com/docs/skills/",
+      "source": "./plugins/pull-requests"
+    },
+    {
+      "name": "pulumi",
+      "description": "Stacks and cloud resources",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pulumi"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://www.pulumi.com/docs/iac/guides/ai-integration/mcp-server/",
+      "source": "./plugins/pulumi"
+    },
+    {
+      "name": "puppeteer",
+      "description": "Headless browser and screenshots",
+      "version": "1.0.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Browsers",
+      "homepage": "https://www.npmjs.com/package/@modelcontextprotocol/server-puppeteer",
+      "source": "./plugins/puppeteer"
+    },
+    {
+      "name": "qdrant",
+      "description": "Vector search and memory",
+      "version": "1.0.0",
+      "author": {
+        "name": "Qdrant"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/qdrant/mcp-server-qdrant",
+      "source": "./plugins/qdrant"
+    },
+    {
+      "name": "redis",
+      "description": "Keys, streams and server stats",
+      "version": "1.0.0",
+      "author": {
+        "name": "Redis"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/redis/mcp-redis",
+      "source": "./plugins/redis"
+    },
+    {
+      "name": "ref",
+      "description": "Docs search with less context",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ref"
+      },
+      "category": "Search & docs",
+      "homepage": "https://github.com/ref-tools/ref-tools-mcp",
+      "source": "./plugins/ref"
+    },
+    {
+      "name": "render",
+      "description": "Services, deploys and logs",
+      "version": "1.0.0",
+      "author": {
+        "name": "Render"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://render.com/docs/mcp-server",
+      "source": "./plugins/render"
+    },
+    {
+      "name": "replicate",
+      "description": "Run AI models",
+      "version": "1.0.0",
+      "author": {
+        "name": "Replicate"
+      },
+      "category": "AI & data",
+      "homepage": "https://replicate.com/docs/reference/mcp",
+      "source": "./plugins/replicate"
+    },
+    {
+      "name": "resend",
+      "description": "Send and manage email",
+      "version": "1.0.0",
+      "author": {
+        "name": "Resend"
+      },
+      "category": "Content & email",
+      "homepage": "https://resend.com/docs/knowledge-base/mcp-server",
+      "source": "./plugins/resend"
+    },
+    {
+      "name": "rollbar",
+      "description": "Errors and deploys",
+      "version": "1.0.0",
+      "author": {
+        "name": "Rollbar"
+      },
+      "category": "Monitoring",
+      "homepage": "https://github.com/rollbar/rollbar-mcp-server",
+      "source": "./plugins/rollbar"
+    },
+    {
+      "name": "sanity",
+      "description": "Content, schemas and queries",
+      "version": "1.1.0",
+      "author": {
+        "name": "Sanity"
+      },
+      "category": "Content & email",
+      "homepage": "https://www.sanity.io/docs/compute-and-ai/mcp-server",
+      "source": "./plugins/sanity"
+    },
+    {
+      "name": "sentry",
+      "description": "Issues, stack traces and fixes",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Monitoring",
+      "homepage": "https://docs.sentry.io/api/",
+      "source": "./plugins/sentry"
+    },
+    {
+      "name": "sequential-thinking",
+      "description": "Step-by-step problem solving",
+      "version": "1.0.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Files & memory",
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "source": "./plugins/sequential-thinking"
+    },
+    {
+      "name": "shopify",
+      "description": "Shopify dev docs and APIs",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shopify"
+      },
+      "category": "Payments",
+      "homepage": "https://shopify.dev/docs/apps/build/devmcp",
+      "source": "./plugins/shopify"
+    },
+    {
+      "name": "slack",
+      "description": "Channels, messages and threads",
+      "version": "1.1.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Work & chat",
+      "homepage": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack",
+      "source": "./plugins/slack"
+    },
+    {
+      "name": "splunk",
+      "description": "SPL searches and indexes",
+      "version": "1.0.0",
+      "author": {
+        "name": "Splunk (Cisco)"
+      },
+      "category": "Monitoring",
+      "homepage": "https://help.splunk.com/en/splunk-cloud-platform/mcp-server-for-splunk-platform/1.1/connecting-to-the-mcp-server-and-settings",
+      "source": "./plugins/splunk"
+    },
+    {
+      "name": "sqlite",
+      "description": "Query a local SQLite file",
+      "version": "1.0.0",
+      "author": {
+        "name": "Model Context Protocol"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
+      "source": "./plugins/sqlite"
+    },
+    {
+      "name": "square",
+      "description": "Payments, orders and inventory",
+      "version": "1.0.0",
+      "author": {
+        "name": "Square (Block)"
+      },
+      "category": "Payments",
+      "homepage": "https://developer.squareup.com/docs/mcp",
+      "source": "./plugins/square"
+    },
+    {
+      "name": "stripe",
+      "description": "Payments, customers and billing",
+      "version": "1.1.0",
+      "author": {
+        "name": "Stripe"
+      },
+      "category": "Payments",
+      "homepage": "https://docs.stripe.com/mcp",
+      "source": "./plugins/stripe"
+    },
+    {
+      "name": "supabase",
+      "description": "Database, auth and storage",
+      "version": "1.1.0",
+      "author": {
+        "name": "Supabase"
+      },
+      "category": "Databases",
+      "homepage": "https://supabase.com/docs/guides/getting-started/mcp",
+      "source": "./plugins/supabase"
+    },
+    {
+      "name": "tavily",
+      "description": "Web search and extraction",
+      "version": "1.1.0",
+      "author": {
+        "name": "Tavily"
+      },
+      "category": "Search & docs",
+      "homepage": "https://docs.tavily.com/documentation/mcp",
+      "source": "./plugins/tavily"
+    },
+    {
+      "name": "terraform",
+      "description": "Registry, modules and runs",
+      "version": "1.0.0",
+      "author": {
+        "name": "HashiCorp"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://github.com/hashicorp/terraform-mcp-server",
+      "source": "./plugins/terraform"
+    },
+    {
+      "name": "upstash",
+      "description": "Redis and QStash",
+      "version": "1.0.0",
+      "author": {
+        "name": "Upstash"
+      },
+      "category": "Databases",
+      "homepage": "https://github.com/upstash/mcp-server",
+      "source": "./plugins/upstash"
+    },
+    {
+      "name": "vercel",
+      "description": "Builds, logs and deployments",
+      "version": "1.0.0",
+      "author": {
+        "name": "December"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://vercel.com/docs/cli",
+      "source": "./plugins/vercel"
+    },
+    {
+      "name": "wandb",
+      "description": "Runs, metrics and reports",
+      "version": "1.0.0",
+      "author": {
+        "name": "Weights & Biases (CoreWeave)"
+      },
+      "category": "AI & data",
+      "homepage": "https://docs.coreweave.com/platform/mcp-server",
+      "source": "./plugins/wandb"
+    },
+    {
+      "name": "xlsx",
+      "description": "Make and edit spreadsheets",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "Documents",
+      "homepage": "https://github.com/anthropics/skills",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills",
+        "sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/xlsx"
+      ]
+    },
+    {
+      "name": "zapier",
+      "description": "Actions across 8,000 apps",
+      "version": "1.0.0",
+      "author": {
+        "name": "Zapier"
+      },
+      "category": "Work & chat",
+      "homepage": "https://docs.zapier.com/mcp/get-started/connect/other.md",
+      "source": "./plugins/zapier"
+    }
+  ]
+}

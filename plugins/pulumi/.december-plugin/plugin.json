@@ -1,0 +1,9 @@
+{
+  "name": "pulumi",
+  "version": "1.0.0",
+  "description": "Stacks and cloud resources",
+  "author": {
+    "name": "Pulumi"
+  },
+  "homepage": "https://www.pulumi.com/docs/iac/guides/ai-integration/mcp-server/"
+}

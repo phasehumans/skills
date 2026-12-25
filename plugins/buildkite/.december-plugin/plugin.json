@@ -1,0 +1,9 @@
+{
+  "name": "buildkite",
+  "version": "1.0.0",
+  "description": "Pipelines, builds and logs",
+  "author": {
+    "name": "Buildkite"
+  },
+  "homepage": "https://buildkite.com/docs/apis/mcp-server"
+}

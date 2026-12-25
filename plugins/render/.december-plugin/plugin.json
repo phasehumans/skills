@@ -1,0 +1,9 @@
+{
+  "name": "render",
+  "version": "1.0.0",
+  "description": "Services, deploys and logs",
+  "author": {
+    "name": "Render"
+  },
+  "homepage": "https://render.com/docs/mcp-server"
+}

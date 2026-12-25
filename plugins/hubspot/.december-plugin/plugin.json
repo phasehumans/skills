@@ -1,0 +1,9 @@
+{
+  "name": "hubspot",
+  "version": "1.0.0",
+  "description": "CRM records, notes and tasks",
+  "author": {
+    "name": "HubSpot"
+  },
+  "homepage": "https://www.npmjs.com/package/@hubspot/mcp-server"
+}

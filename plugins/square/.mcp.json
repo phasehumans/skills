@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "square": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "square-mcp-server",
+        "start"
+      ],
+      "env": {
+        "ACCESS_TOKEN": "${SQUARE_ACCESS_TOKEN}",
+        "SANDBOX": "${SQUARE_SANDBOX}"
+      }
+    }
+  }
+}

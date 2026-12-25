@@ -1,0 +1,15 @@
+{
+  "title": "Chronosphere",
+  "category": "Monitoring",
+  "secrets": [
+    {
+      "name": "CHRONOSPHERE_TENANT",
+      "label": "Chronosphere tenant name",
+      "setting": true
+    },
+    {
+      "name": "CHRONOSPHERE_API_TOKEN",
+      "label": "Chronosphere API token"
+    }
+  ]
+}

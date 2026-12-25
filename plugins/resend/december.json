@@ -1,0 +1,11 @@
+{
+  "title": "Resend",
+  "category": "Content & email",
+  "keyUrl": "https://resend.com/api-keys",
+  "secrets": [
+    {
+      "name": "RESEND_API_KEY",
+      "label": "Resend API key"
+    }
+  ]
+}

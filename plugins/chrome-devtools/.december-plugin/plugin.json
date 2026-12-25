@@ -1,0 +1,9 @@
+{
+  "name": "chrome-devtools",
+  "version": "1.0.0",
+  "description": "Debug and profile pages",
+  "author": {
+    "name": "Google (Chrome DevTools)"
+  },
+  "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/configuration.md"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "cloudflare",
+  "version": "1.0.0",
+  "description": "Workers, DNS and docs",
+  "author": {
+    "name": "Cloudflare"
+  },
+  "homepage": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+}

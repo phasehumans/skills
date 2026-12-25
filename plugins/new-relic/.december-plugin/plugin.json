@@ -1,0 +1,9 @@
+{
+  "name": "new-relic",
+  "version": "1.0.0",
+  "description": "NRQL telemetry and alerts",
+  "author": {
+    "name": "New Relic"
+  },
+  "homepage": "https://docs.newrelic.com/docs/agentic-ai/mcp/setup/"
+}

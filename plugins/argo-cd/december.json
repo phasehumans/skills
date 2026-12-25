@@ -1,0 +1,15 @@
+{
+  "title": "Argo CD",
+  "category": "Cloud & deploys",
+  "secrets": [
+    {
+      "name": "ARGOCD_BASE_URL",
+      "label": "Argo CD server URL",
+      "setting": true
+    },
+    {
+      "name": "ARGOCD_API_TOKEN",
+      "label": "Argo CD API token"
+    }
+  ]
+}

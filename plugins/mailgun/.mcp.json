@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mailgun": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mailgun/mcp-server"
+      ]
+    }
+  }
+}

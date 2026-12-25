@@ -1,0 +1,11 @@
+{
+  "title": "Brave Search",
+  "category": "Search & docs",
+  "keyUrl": "https://api-dashboard.search.brave.com/app/keys",
+  "secrets": [
+    {
+      "name": "BRAVE_API_KEY",
+      "label": "Brave Search API key"
+    }
+  ]
+}

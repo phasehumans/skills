@@ -1,0 +1,22 @@
+{
+  "title": "Sentry",
+  "category": "Monitoring",
+  "keyUrl": "https://sentry.io/settings/account/api/auth-tokens/",
+  "secrets": [
+    {
+      "name": "SENTRY_AUTH_TOKEN",
+      "label": "Sentry auth token"
+    },
+    {
+      "name": "SENTRY_ORG",
+      "label": "Sentry organization slug",
+      "setting": true
+    },
+    {
+      "name": "SENTRY_URL",
+      "label": "Sentry address, e.g. https://de.sentry.io",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

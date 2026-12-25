@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cloudinary": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "@cloudinary/asset-management-mcp",
+        "--",
+        "mcp",
+        "start"
+      ]
+    }
+  }
+}

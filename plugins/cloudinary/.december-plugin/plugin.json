@@ -1,0 +1,9 @@
+{
+  "name": "cloudinary",
+  "version": "1.0.0",
+  "description": "Images, video and assets",
+  "author": {
+    "name": "Cloudinary"
+  },
+  "homepage": "https://cloudinary.com/documentation/cloudinary_llm_mcp"
+}

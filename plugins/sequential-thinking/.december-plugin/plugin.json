@@ -1,0 +1,9 @@
+{
+  "name": "sequential-thinking",
+  "version": "1.0.0",
+  "description": "Step-by-step problem solving",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+}

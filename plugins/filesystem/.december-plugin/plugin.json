@@ -1,0 +1,9 @@
+{
+  "name": "filesystem",
+  "version": "1.0.0",
+  "description": "Read and write allowed folders",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+}

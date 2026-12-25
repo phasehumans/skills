@@ -1,0 +1,9 @@
+{
+  "name": "shopify",
+  "version": "1.0.0",
+  "description": "Shopify dev docs and APIs",
+  "author": {
+    "name": "Shopify"
+  },
+  "homepage": "https://shopify.dev/docs/apps/build/devmcp"
+}

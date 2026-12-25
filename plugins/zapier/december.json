@@ -1,0 +1,11 @@
+{
+  "title": "Zapier",
+  "category": "Work & chat",
+  "keyUrl": "https://mcp.zapier.com",
+  "secrets": [
+    {
+      "name": "ZAPIER_MCP_TOKEN",
+      "label": "Zapier MCP connection token"
+    }
+  ]
+}

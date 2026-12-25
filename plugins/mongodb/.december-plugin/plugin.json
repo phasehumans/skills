@@ -1,0 +1,9 @@
+{
+  "name": "mongodb",
+  "version": "1.0.0",
+  "description": "Documents, collections and Atlas",
+  "author": {
+    "name": "MongoDB"
+  },
+  "homepage": "https://github.com/mongodb-js/mongodb-mcp-server"
+}

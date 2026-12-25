@@ -1,0 +1,9 @@
+{
+  "name": "square",
+  "version": "1.0.0",
+  "description": "Payments, orders and inventory",
+  "author": {
+    "name": "Square (Block)"
+  },
+  "homepage": "https://developer.squareup.com/docs/mcp"
+}

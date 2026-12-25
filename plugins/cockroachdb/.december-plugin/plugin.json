@@ -1,0 +1,9 @@
+{
+  "name": "cockroachdb",
+  "version": "1.0.0",
+  "description": "Clusters, schemas and SQL",
+  "author": {
+    "name": "Cockroach Labs"
+  },
+  "homepage": "https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server"
+}

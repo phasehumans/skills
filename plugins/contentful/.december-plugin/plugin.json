@@ -1,0 +1,9 @@
+{
+  "name": "contentful",
+  "version": "1.0.0",
+  "description": "Entries, assets and content types",
+  "author": {
+    "name": "Contentful"
+  },
+  "homepage": "https://github.com/contentful/contentful-mcp-server"
+}

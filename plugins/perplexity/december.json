@@ -1,0 +1,11 @@
+{
+  "title": "Perplexity",
+  "category": "Search & docs",
+  "keyUrl": "https://console.perplexity.ai/project/keys",
+  "secrets": [
+    {
+      "name": "PERPLEXITY_API_KEY",
+      "label": "Perplexity API key"
+    }
+  ]
+}

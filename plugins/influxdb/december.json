@@ -1,0 +1,37 @@
+{
+  "title": "InfluxDB",
+  "category": "Databases",
+  "secrets": [
+    {
+      "name": "INFLUX_DB_INSTANCE_URL",
+      "label": "InfluxDB 3 instance URL",
+      "setting": true
+    },
+    {
+      "name": "INFLUX_DB_TOKEN",
+      "label": "InfluxDB database token"
+    },
+    {
+      "name": "INFLUX_DB_PRODUCT_TYPE",
+      "label": "core, enterprise, cloud-serverless, cloud-dedicated, clustered",
+      "setting": true
+    },
+    {
+      "name": "INFLUX_DB_CLUSTER_ID",
+      "label": "Cloud Dedicated cluster ID",
+      "setting": true,
+      "optional": true
+    },
+    {
+      "name": "INFLUX_DB_ACCOUNT_ID",
+      "label": "Cloud Dedicated account ID",
+      "setting": true,
+      "optional": true
+    },
+    {
+      "name": "INFLUX_DB_MANAGEMENT_TOKEN",
+      "label": "Management token (Dedicated/Clustered)",
+      "optional": true
+    }
+  ]
+}

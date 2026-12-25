@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pulumi": {
+      "type": "http",
+      "url": "https://mcp.ai.pulumi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PULUMI_ACCESS_TOKEN}",
+        "X-Pulumi-Org": "${PULUMI_ORG}"
+      }
+    }
+  }
+}

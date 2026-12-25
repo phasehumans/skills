@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dynatrace": {
+      "type": "http",
+      "url": "https://${DYNATRACE_ENV_HOST}/platform-reserved/mcp-gateway/v0.1/servers/dynatrace-mcp/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DYNATRACE_PLATFORM_TOKEN}"
+      }
+    }
+  }
+}

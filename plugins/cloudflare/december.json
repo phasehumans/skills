@@ -1,0 +1,11 @@
+{
+  "title": "Cloudflare",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://dash.cloudflare.com/profile/api-tokens",
+  "secrets": [
+    {
+      "name": "CLOUDFLARE_API_TOKEN",
+      "label": "Cloudflare API token"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Upstash",
+  "category": "Databases",
+  "keyUrl": "https://console.upstash.com/account/api",
+  "secrets": [
+    {
+      "name": "UPSTASH_EMAIL",
+      "label": "Upstash account email",
+      "setting": true
+    },
+    {
+      "name": "UPSTASH_API_KEY",
+      "label": "Management API key"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "argo-cd",
+  "version": "1.0.0",
+  "description": "Applications and syncs",
+  "author": {
+    "name": "Argo Project Labs"
+  },
+  "homepage": "https://github.com/argoproj-labs/mcp-for-argocd"
+}

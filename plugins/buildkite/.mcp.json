@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "buildkite": {
+      "type": "http",
+      "url": "https://mcp.buildkite.com/direct",
+      "headers": {
+        "Authorization": "Bearer ${BUILDKITE_API_TOKEN}"
+      }
+    }
+  }
+}

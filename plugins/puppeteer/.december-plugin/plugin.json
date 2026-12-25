@@ -1,0 +1,9 @@
+{
+  "name": "puppeteer",
+  "version": "1.0.0",
+  "description": "Headless browser and screenshots",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://www.npmjs.com/package/@modelcontextprotocol/server-puppeteer"
+}

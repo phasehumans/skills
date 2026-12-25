@@ -1,0 +1,9 @@
+{
+  "name": "dbt",
+  "version": "1.0.0",
+  "description": "Models, jobs and semantic layer",
+  "author": {
+    "name": "dbt Labs"
+  },
+  "homepage": "https://docs.getdbt.com/docs/dbt-ai/setup-remote-mcp"
+}

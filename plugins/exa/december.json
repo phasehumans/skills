@@ -1,0 +1,11 @@
+{
+  "title": "Exa",
+  "category": "Search & docs",
+  "keyUrl": "https://dashboard.exa.ai/api-keys",
+  "secrets": [
+    {
+      "name": "EXA_API_KEY",
+      "label": "Exa API key"
+    }
+  ]
+}

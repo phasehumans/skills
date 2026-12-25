@@ -1,0 +1,9 @@
+{
+  "name": "playwright",
+  "version": "1.2.0",
+  "description": "Browser actions and page tests",
+  "author": {
+    "name": "Microsoft"
+  },
+  "homepage": "https://github.com/microsoft/playwright-mcp"
+}

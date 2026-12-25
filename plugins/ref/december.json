@@ -1,0 +1,11 @@
+{
+  "title": "Ref",
+  "category": "Search & docs",
+  "keyUrl": "https://ref.tools",
+  "secrets": [
+    {
+      "name": "REF_API_KEY",
+      "label": "Ref API key"
+    }
+  ]
+}

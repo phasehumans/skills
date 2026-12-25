@@ -1,0 +1,21 @@
+{
+  "title": "dbt",
+  "category": "AI & data",
+  "keyUrl": "https://docs.getdbt.com/docs/dbt-apis/user-tokens",
+  "secrets": [
+    {
+      "name": "DBT_HOST",
+      "label": "dbt platform host, e.g. cloud.getdbt.com",
+      "setting": true
+    },
+    {
+      "name": "DBT_TOKEN",
+      "label": "dbt personal or service token"
+    },
+    {
+      "name": "DBT_PROD_ENV_ID",
+      "label": "Production environment ID (number)",
+      "setting": true
+    }
+  ]
+}

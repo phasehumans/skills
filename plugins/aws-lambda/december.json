@@ -1,0 +1,25 @@
+{
+  "title": "AWS Lambda",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://console.aws.amazon.com/iam/home#/security_credentials",
+  "secrets": [
+    {
+      "name": "AWS_ACCESS_KEY_ID",
+      "label": "AWS access key ID"
+    },
+    {
+      "name": "AWS_SECRET_ACCESS_KEY",
+      "label": "AWS secret access key"
+    },
+    {
+      "name": "AWS_REGION",
+      "label": "AWS region, e.g. us-east-1",
+      "setting": true
+    },
+    {
+      "name": "AWS_SESSION_TOKEN",
+      "label": "Session token for temporary credentials",
+      "optional": true
+    }
+  ]
+}

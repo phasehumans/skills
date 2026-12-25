@@ -1,0 +1,9 @@
+{
+  "name": "qdrant",
+  "version": "1.0.0",
+  "description": "Vector search and memory",
+  "author": {
+    "name": "Qdrant"
+  },
+  "homepage": "https://github.com/qdrant/mcp-server-qdrant"
+}

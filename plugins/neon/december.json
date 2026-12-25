@@ -1,0 +1,11 @@
+{
+  "title": "Neon",
+  "category": "Databases",
+  "keyUrl": "https://neon.com/docs/manage/api-keys#creating-api-keys",
+  "secrets": [
+    {
+      "name": "NEON_API_KEY",
+      "label": "Neon API key"
+    }
+  ]
+}

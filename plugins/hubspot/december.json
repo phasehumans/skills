@@ -1,0 +1,11 @@
+{
+  "title": "HubSpot",
+  "category": "Work & chat",
+  "keyUrl": "https://app.hubspot.com/private-apps/",
+  "secrets": [
+    {
+      "name": "HUBSPOT_PRIVATE_APP_TOKEN",
+      "label": "HubSpot private app token"
+    }
+  ]
+}

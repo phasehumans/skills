@@ -1,0 +1,9 @@
+{
+  "name": "slack",
+  "version": "1.1.0",
+  "description": "Channels, messages and threads",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack"
+}

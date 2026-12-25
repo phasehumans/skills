@@ -1,0 +1,28 @@
+{
+  "title": "Contentful",
+  "category": "Content & email",
+  "keyUrl": "https://app.contentful.com/account/profile/cma_tokens",
+  "secrets": [
+    {
+      "name": "CONTENTFUL_MANAGEMENT_ACCESS_TOKEN",
+      "label": "Contentful management (CMA) token"
+    },
+    {
+      "name": "CONTENTFUL_SPACE_ID",
+      "label": "Contentful space ID",
+      "setting": true
+    },
+    {
+      "name": "CONTENTFUL_ENVIRONMENT_ID",
+      "label": "Environment, default master",
+      "setting": true,
+      "optional": true
+    },
+    {
+      "name": "CONTENTFUL_HOST",
+      "label": "API host, default api.contentful.com",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

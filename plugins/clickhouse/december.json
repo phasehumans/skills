@@ -1,0 +1,32 @@
+{
+  "title": "ClickHouse",
+  "category": "Databases",
+  "secrets": [
+    {
+      "name": "CLICKHOUSE_HOST",
+      "label": "ClickHouse host",
+      "setting": true
+    },
+    {
+      "name": "CLICKHOUSE_USER",
+      "label": "ClickHouse user",
+      "setting": true
+    },
+    {
+      "name": "CLICKHOUSE_PASSWORD",
+      "label": "ClickHouse password"
+    },
+    {
+      "name": "CLICKHOUSE_PORT",
+      "label": "HTTP port (8443 or 8123)",
+      "setting": true,
+      "optional": true
+    },
+    {
+      "name": "CLICKHOUSE_SECURE",
+      "label": "Use TLS (true/false)",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "productivity",
+  "version": "1.0.0",
+  "description": "Learn, write and set things up",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://trydecember.com/docs/skills/",
+  "license": "MIT"
+}

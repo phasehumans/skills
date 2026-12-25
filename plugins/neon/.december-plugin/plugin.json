@@ -1,0 +1,9 @@
+{
+  "name": "neon",
+  "version": "1.0.0",
+  "description": "Serverless Postgres branches",
+  "author": {
+    "name": "Neon"
+  },
+  "homepage": "https://neon.com/docs/ai/neon-mcp-server"
+}

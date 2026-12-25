@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dbt": {
+      "type": "http",
+      "url": "https://${DBT_HOST}/api/ai/v1/mcp/",
+      "headers": {
+        "Authorization": "Token ${DBT_TOKEN}",
+        "x-dbt-prod-environment-id": "${DBT_PROD_ENV_ID}"
+      }
+    }
+  }
+}

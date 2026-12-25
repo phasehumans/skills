@@ -1,0 +1,9 @@
+{
+  "name": "paypal",
+  "version": "1.0.0",
+  "description": "Orders, invoices and payments",
+  "author": {
+    "name": "PayPal"
+  },
+  "homepage": "https://developer.paypal.com/tools/mcp-server/"
+}

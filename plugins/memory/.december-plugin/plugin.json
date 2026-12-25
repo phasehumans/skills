@@ -1,0 +1,9 @@
+{
+  "name": "memory",
+  "version": "1.0.0",
+  "description": "A knowledge graph across sessions",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Corridor",
+  "category": "Code & CI",
+  "keyUrl": "https://app.corridor.dev/settings",
+  "secrets": [
+    {
+      "name": "CORRIDOR_API_TOKEN",
+      "label": "Corridor API token"
+    }
+  ]
+}

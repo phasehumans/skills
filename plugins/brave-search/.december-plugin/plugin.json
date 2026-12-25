@@ -1,0 +1,9 @@
+{
+  "name": "brave-search",
+  "version": "1.1.0",
+  "description": "Web and local search",
+  "author": {
+    "name": "Brave"
+  },
+  "homepage": "https://github.com/brave/brave-search-mcp-server"
+}

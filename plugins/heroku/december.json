@@ -1,0 +1,11 @@
+{
+  "title": "Heroku",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://dashboard.heroku.com/account/applications",
+  "secrets": [
+    {
+      "name": "HEROKU_API_KEY",
+      "label": "Heroku authorization token"
+    }
+  ]
+}

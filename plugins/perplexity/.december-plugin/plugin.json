@@ -1,0 +1,9 @@
+{
+  "name": "perplexity",
+  "version": "1.0.0",
+  "description": "Web search and research",
+  "author": {
+    "name": "Perplexity"
+  },
+  "homepage": "https://docs.perplexity.ai/guides/mcp-server"
+}

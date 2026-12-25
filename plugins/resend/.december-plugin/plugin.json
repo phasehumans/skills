@@ -1,0 +1,9 @@
+{
+  "name": "resend",
+  "version": "1.0.0",
+  "description": "Send and manage email",
+  "author": {
+    "name": "Resend"
+  },
+  "homepage": "https://resend.com/docs/knowledge-base/mcp-server"
+}

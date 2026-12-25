@@ -1,0 +1,10 @@
+{
+  "title": "Better Stack",
+  "category": "Monitoring",
+  "secrets": [
+    {
+      "name": "BETTERSTACK_API_TOKEN",
+      "label": "Better Stack API token"
+    }
+  ]
+}

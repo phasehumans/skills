@@ -1,0 +1,10 @@
+{
+  "name": "code-quality",
+  "version": "1.0.0",
+  "description": "Refactor, explain and security review",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://trydecember.com/docs/skills/",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "appwrite",
+  "version": "1.0.0",
+  "description": "Databases, users and storage",
+  "author": {
+    "name": "Appwrite"
+  },
+  "homepage": "https://appwrite.io/docs/advanced/self-hosting/mcp"
+}

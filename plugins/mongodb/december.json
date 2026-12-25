@@ -1,0 +1,22 @@
+{
+  "title": "MongoDB",
+  "category": "Databases",
+  "keyUrl": "https://cloud.mongodb.com",
+  "secrets": [
+    {
+      "name": "MDB_MCP_CONNECTION_STRING",
+      "label": "MongoDB connection string",
+      "optional": true
+    },
+    {
+      "name": "MDB_MCP_API_CLIENT_ID",
+      "label": "Atlas service account client ID",
+      "optional": true
+    },
+    {
+      "name": "MDB_MCP_API_CLIENT_SECRET",
+      "label": "Atlas service account secret",
+      "optional": true
+    }
+  ]
+}

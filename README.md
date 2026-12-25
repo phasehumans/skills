@@ -3,38 +3,39 @@
 </p>
 
 <p align="center">
-  Skills for coding agent (<a href="https://trydecember.com">trydecember.com</a>)
+  <b>English</b> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ko.md">한국어</a> | <a href="README.es.md">Español</a> | <a href="README.ru.md">Русский</a> | <a href="README.mr.md">मराठी</a>
 </p>
 
-### Install
+Skills, plugins and connections for [December](https://trydecember.com). They also work in other coding agents.
+
+<p align="center">
+  <img src="./assets/readme.png" alt="Logos of tools that have a plugin in this repo" width="100%"/>
+</p>
+
+- **Skills.** Steps that an agent follows for one job, such as `plan`, `debug`, `tdd` or `code-review`.
+- **Plugins.** Sets of skills and connections that you install together. There are 90+ in this repo.
+- **Connections.** MCP servers for the tools you use, such as GitHub, Stripe, Sentry, Linear and Supabase.
+- **From the source.** Skills from Stripe, Vercel, Anthropic, Matt Pocock and others come from their own repos and keep their licenses.
+
+### Get started
+
+The core skills are built into December. To add a plugin, run:
 
 ```bash
-december skill add phasehumans/skills
+december plugin discover
+december plugin install stripe
 ```
 
-Or install globally:
+In December Cloud, open **Settings > Connections > Plugins**.
+
+Other agents:
 
 ```bash
-december skill add phasehumans/skills --global
+npx skills add phasehumans/skills
 ```
 
-Every skill is immediately available in your December terminal session as a slash command.
+Read the docs for [skills](https://trydecember.com/docs/skills) and [plugins](https://trydecember.com/docs/plugins) for more.
 
-### Skills
+### Feedback and bugs
 
-- **grill-me**: Clarifies requirements and edge cases before writing code
-- **plan**: Creates a step-by-step implementation plan with verification steps
-- **to-spec**: Turns ideas into a clear technical specification
-- **to-tickets**: Breaks a specification into small, actionable tasks
-- **implement**: Builds and tests features step-by-step
-- **code-review**: Reviews code changes for bugs and quality
-- **tdd**: Follows a test-driven development cycle
-- **debug**: Finds and fixes the root cause of bugs systematically
-- **refactor**: Simplifies code and reduces complexity without breaking tests
-- **security-review**: Audits code for vulnerabilities and leaked secrets
-- **pr-ready**: Verifies checks and drafts a clean pull request summary
-- **explain**: Explains architecture and complex code in plain English
-- **handoff**: Saves session context for another agent
-- **setup-december-skills**: Configures project docs and setup
-
-Questions or feedback? [Open an issue](https://github.com/phasehumans/skills/issues) or email us at [team@trydecember.com](mailto:team@trydecember.com).
+If you find a bug or want a skill, [open an issue](https://github.com/phasehumans/skills/issues) or email [team@trydecember.com](mailto:team@trydecember.com).

@@ -1,0 +1,11 @@
+{
+  "title": "New Relic",
+  "category": "Monitoring",
+  "keyUrl": "https://one.newrelic.com/api-keys",
+  "secrets": [
+    {
+      "name": "NEW_RELIC_API_KEY",
+      "label": "New Relic user API key"
+    }
+  ]
+}

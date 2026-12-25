@@ -1,0 +1,11 @@
+{
+  "title": "Vercel",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://vercel.com/account/settings/tokens",
+  "secrets": [
+    {
+      "name": "VERCEL_TOKEN",
+      "label": "Vercel token"
+    }
+  ]
+}

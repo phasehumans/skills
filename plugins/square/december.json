@@ -1,0 +1,17 @@
+{
+  "title": "Square",
+  "category": "Payments",
+  "keyUrl": "https://developer.squareup.com/apps",
+  "secrets": [
+    {
+      "name": "SQUARE_ACCESS_TOKEN",
+      "label": "Square access token"
+    },
+    {
+      "name": "SQUARE_SANDBOX",
+      "label": "Set true for sandbox",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

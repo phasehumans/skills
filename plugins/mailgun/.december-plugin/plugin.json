@@ -1,0 +1,9 @@
+{
+  "name": "mailgun",
+  "version": "1.0.0",
+  "description": "Send email and stats",
+  "author": {
+    "name": "Mailgun"
+  },
+  "homepage": "https://github.com/mailgun/mailgun-mcp-server"
+}

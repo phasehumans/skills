@@ -1,0 +1,20 @@
+{
+  "title": "Cloudinary",
+  "category": "Content & email",
+  "keyUrl": "https://console.cloudinary.com/settings/api-keys",
+  "secrets": [
+    {
+      "name": "CLOUDINARY_CLOUD_NAME",
+      "label": "Cloudinary cloud name",
+      "setting": true
+    },
+    {
+      "name": "CLOUDINARY_API_KEY",
+      "label": "Cloudinary API key"
+    },
+    {
+      "name": "CLOUDINARY_API_SECRET",
+      "label": "Cloudinary API secret"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "digitalocean",
+  "version": "1.0.0",
+  "description": "Apps, droplets and databases",
+  "author": {
+    "name": "DigitalOcean"
+  },
+  "homepage": "https://github.com/digitalocean-labs/mcp-digitalocean"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "firecrawl",
+  "version": "1.1.0",
+  "description": "Scrape, crawl and search the web",
+  "author": {
+    "name": "Firecrawl"
+  },
+  "homepage": "https://docs.firecrawl.dev/mcp-server/keyless"
+}

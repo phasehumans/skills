@@ -1,0 +1,9 @@
+{
+  "name": "better-stack",
+  "version": "1.0.0",
+  "description": "Uptime, logs and incidents",
+  "author": {
+    "name": "Better Stack"
+  },
+  "homepage": "https://betterstack.com/docs/getting-started/integrations/mcp/"
+}

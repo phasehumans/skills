@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "chronosphere": {
+      "type": "http",
+      "url": "https://${CHRONOSPHERE_TENANT}.chronosphere.io/api/mcp/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CHRONOSPHERE_API_TOKEN}"
+      }
+    }
+  }
+}

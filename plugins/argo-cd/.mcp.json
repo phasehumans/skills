@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "argo-cd": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "argocd-mcp@latest",
+        "stdio"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rollbar": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@rollbar/mcp-server@latest"
+      ]
+    }
+  }
+}

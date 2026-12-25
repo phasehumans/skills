@@ -1,0 +1,11 @@
+{
+  "title": "DigitalOcean",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://cloud.digitalocean.com/account/api/tokens",
+  "secrets": [
+    {
+      "name": "DIGITALOCEAN_API_TOKEN",
+      "label": "DigitalOcean personal access token"
+    }
+  ]
+}

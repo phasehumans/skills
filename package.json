@@ -1,7 +1,7 @@
 {
   "name": "@trydecember/skills",
-  "version": "1.0.2",
-  "description": "skills for coding agent.",
+  "version": "0.0.1",
+  "description": "Skills, plugins and connections for coding agents.",
   "homepage": "https://trydecember.com/docs/skills",
   "bugs": {
     "url": "https://github.com/phasehumans/skills/issues"
@@ -14,17 +14,21 @@
     "access": "public"
   },
   "files": [
-    "skills",
-    "README.md",
+    ".december-plugin",
+    "plugins",
+    "vendor.json",
     "LICENSE"
   ],
   "scripts": {
-    "test": "bun test"
+    "build": "node scripts/build.mjs",
+    "vendor": "node scripts/vendor.mjs",
+    "test": "node --test"
   },
-  "author": "Chaitanya Sonawane <team@trydecember.com>",
+  "author": "Chetan Sonawane <team@trydecember.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/phasehumans/skills.git"
-  }
+  },
+  "type": "module"
 }

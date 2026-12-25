@@ -1,0 +1,12 @@
+{
+  "title": "Context7",
+  "category": "Search & docs",
+  "keyUrl": "https://context7.com/dashboard?tab=settings",
+  "secrets": [
+    {
+      "name": "CONTEXT7_API_KEY",
+      "label": "Context7 API key (optional)",
+      "optional": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "datadog": {
+      "type": "http",
+      "url": "https://mcp.${DD_SITE}/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DATADOG_ACCESS_TOKEN}"
+      }
+    }
+  }
+}

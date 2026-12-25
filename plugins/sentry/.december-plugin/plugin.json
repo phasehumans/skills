@@ -1,0 +1,9 @@
+{
+  "name": "sentry",
+  "version": "1.0.0",
+  "description": "Issues, stack traces and fixes",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://docs.sentry.io/api/"
+}

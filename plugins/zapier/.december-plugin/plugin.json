@@ -1,0 +1,9 @@
+{
+  "name": "zapier",
+  "version": "1.0.0",
+  "description": "Actions across 8,000 apps",
+  "author": {
+    "name": "Zapier"
+  },
+  "homepage": "https://docs.zapier.com/mcp/get-started/connect/other.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Parallel",
+  "category": "Search & docs",
+  "keyUrl": "https://platform.parallel.ai",
+  "secrets": [
+    {
+      "name": "PARALLEL_API_KEY",
+      "label": "Parallel API key"
+    }
+  ]
+}

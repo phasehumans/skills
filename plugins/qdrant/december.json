@@ -1,0 +1,23 @@
+{
+  "title": "Qdrant",
+  "category": "Databases",
+  "keyUrl": "https://cloud.qdrant.io",
+  "secrets": [
+    {
+      "name": "QDRANT_URL",
+      "label": "Qdrant server URL with port",
+      "setting": true
+    },
+    {
+      "name": "QDRANT_API_KEY",
+      "label": "Qdrant API key",
+      "optional": true
+    },
+    {
+      "name": "QDRANT_COLLECTION_NAME",
+      "label": "Default collection name",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

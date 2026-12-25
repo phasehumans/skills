@@ -1,0 +1,9 @@
+{
+  "name": "chronosphere",
+  "version": "1.0.0",
+  "description": "Metrics, logs and traces",
+  "author": {
+    "name": "Chronosphere (Palo Alto Networks)"
+  },
+  "homepage": "https://docs-xcor.paloaltonetworks.com/integrate/mcp-server/authenticate"
+}

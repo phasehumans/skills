@@ -1,0 +1,11 @@
+{
+  "title": "Linear",
+  "category": "Work & chat",
+  "keyUrl": "https://linear.app/settings/account/security",
+  "secrets": [
+    {
+      "name": "LINEAR_API_KEY",
+      "label": "Linear personal API key"
+    }
+  ]
+}

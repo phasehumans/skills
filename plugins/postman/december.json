@@ -1,0 +1,11 @@
+{
+  "title": "Postman",
+  "category": "Code & CI",
+  "keyUrl": "https://postman.postman.co/settings/me/api-keys",
+  "secrets": [
+    {
+      "name": "POSTMAN_API_KEY",
+      "label": "Postman API key"
+    }
+  ]
+}

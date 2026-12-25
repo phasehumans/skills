@@ -1,0 +1,9 @@
+{
+  "name": "corridor",
+  "version": "1.0.0",
+  "description": "Code security guardrails",
+  "author": {
+    "name": "Corridor"
+  },
+  "homepage": "https://docs.corridor.dev/ide-setup/custom-mcp-servers.md"
+}

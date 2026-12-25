@@ -1,0 +1,22 @@
+{
+  "title": "Slack",
+  "category": "Work & chat",
+  "keyUrl": "https://api.slack.com/apps",
+  "secrets": [
+    {
+      "name": "SLACK_BOT_TOKEN",
+      "label": "Slack bot token (xoxb)"
+    },
+    {
+      "name": "SLACK_TEAM_ID",
+      "label": "Slack workspace ID (T...)",
+      "setting": true
+    },
+    {
+      "name": "SLACK_CHANNEL_IDS",
+      "label": "Channel IDs, comma separated",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

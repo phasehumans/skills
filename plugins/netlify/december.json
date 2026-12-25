@@ -1,0 +1,11 @@
+{
+  "title": "Netlify",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://app.netlify.com/user/applications#personal-access-tokens",
+  "secrets": [
+    {
+      "name": "NETLIFY_PERSONAL_ACCESS_TOKEN",
+      "label": "Netlify personal access token"
+    }
+  ]
+}

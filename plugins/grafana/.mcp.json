@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "grafana": {
+      "command": "uvx",
+      "args": [
+        "mcp-grafana"
+      ]
+    }
+  }
+}

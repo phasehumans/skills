@@ -1,0 +1,9 @@
+{
+  "name": "axiom",
+  "version": "1.0.0",
+  "description": "Logs, traces and APL queries",
+  "author": {
+    "name": "Axiom"
+  },
+  "homepage": "https://axiom.co/docs/console/intelligence/mcp-server"
+}

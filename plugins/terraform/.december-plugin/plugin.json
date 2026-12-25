@@ -1,0 +1,9 @@
+{
+  "name": "terraform",
+  "version": "1.0.0",
+  "description": "Registry, modules and runs",
+  "author": {
+    "name": "HashiCorp"
+  },
+  "homepage": "https://github.com/hashicorp/terraform-mcp-server"
+}

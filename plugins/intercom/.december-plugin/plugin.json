@@ -1,0 +1,9 @@
+{
+  "name": "intercom",
+  "version": "1.1.0",
+  "description": "Conversations and contacts",
+  "author": {
+    "name": "Intercom"
+  },
+  "homepage": "https://developers.intercom.com/docs/guides/mcp"
+}

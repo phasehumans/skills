@@ -1,0 +1,11 @@
+{
+  "title": "Convex",
+  "category": "Databases",
+  "keyUrl": "https://dashboard.convex.dev",
+  "secrets": [
+    {
+      "name": "CONVEX_DEPLOY_KEY",
+      "label": "Convex deployment deploy key"
+    }
+  ]
+}

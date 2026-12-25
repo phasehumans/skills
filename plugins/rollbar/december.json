@@ -1,0 +1,10 @@
+{
+  "title": "Rollbar",
+  "category": "Monitoring",
+  "secrets": [
+    {
+      "name": "ROLLBAR_ACCESS_TOKEN",
+      "label": "Rollbar project access token"
+    }
+  ]
+}

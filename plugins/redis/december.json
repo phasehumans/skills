@@ -1,0 +1,10 @@
+{
+  "title": "Redis",
+  "category": "Databases",
+  "secrets": [
+    {
+      "name": "REDIS_URL",
+      "label": "Redis connection URL"
+    }
+  ]
+}

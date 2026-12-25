@@ -1,0 +1,9 @@
+{
+  "name": "aws",
+  "version": "1.0.0",
+  "description": "AWS API calls and docs",
+  "author": {
+    "name": "AWS Labs"
+  },
+  "homepage": "https://awslabs.github.io/mcp/servers/aws-api-mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "convex",
+  "version": "1.0.0",
+  "description": "Tables, functions and logs",
+  "author": {
+    "name": "Convex"
+  },
+  "homepage": "https://docs.convex.dev/ai/convex-mcp-server"
+}

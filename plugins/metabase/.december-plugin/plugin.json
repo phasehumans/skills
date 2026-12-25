@@ -1,0 +1,9 @@
+{
+  "name": "metabase",
+  "version": "1.0.0",
+  "description": "BI questions and dashboards",
+  "author": {
+    "name": "Cognition (community, not Metabase)"
+  },
+  "homepage": "https://www.npmjs.com/package/@cognitionai/metabase-mcp-server"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Sanity",
+  "category": "Content & email",
+  "keyUrl": "https://www.sanity.io/manage",
+  "secrets": [
+    {
+      "name": "SANITY_API_TOKEN",
+      "label": "Sanity API or personal token"
+    }
+  ]
+}

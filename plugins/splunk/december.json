@@ -1,0 +1,15 @@
+{
+  "title": "Splunk",
+  "category": "Monitoring",
+  "secrets": [
+    {
+      "name": "SPLUNK_MCP_URL",
+      "label": "MCP endpoint from Splunk app",
+      "setting": true
+    },
+    {
+      "name": "SPLUNK_MCP_TOKEN",
+      "label": "Splunk MCP encrypted token"
+    }
+  ]
+}

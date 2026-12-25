@@ -1,0 +1,11 @@
+{
+  "title": "Intercom",
+  "category": "Work & chat",
+  "keyUrl": "https://app.intercom.com/a/apps/_/developer-hub",
+  "secrets": [
+    {
+      "name": "INTERCOM_ACCESS_TOKEN",
+      "label": "Intercom access token"
+    }
+  ]
+}

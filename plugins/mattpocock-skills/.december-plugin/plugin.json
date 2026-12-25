@@ -1,0 +1,10 @@
+{
+  "name": "mattpocock-skills",
+  "version": "1.3.2",
+  "description": "Skills for real engineering",
+  "author": {
+    "name": "Matt Pocock"
+  },
+  "homepage": "https://github.com/mattpocock/skills",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "rollbar",
+  "version": "1.0.0",
+  "description": "Errors and deploys",
+  "author": {
+    "name": "Rollbar"
+  },
+  "homepage": "https://github.com/rollbar/rollbar-mcp-server"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "aws-lambda",
+  "version": "1.0.0",
+  "description": "Run Lambda functions as tools",
+  "author": {
+    "name": "AWS Labs"
+  },
+  "homepage": "https://github.com/awslabs/mcp/tree/main/src/lambda-tool-mcp-server"
+}

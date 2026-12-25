@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "contentful": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@contentful/mcp-server"
+      ],
+      "env": {
+        "SPACE_ID": "${CONTENTFUL_SPACE_ID}",
+        "ENVIRONMENT_ID": "${CONTENTFUL_ENVIRONMENT_ID}"
+      }
+    }
+  }
+}

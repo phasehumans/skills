@@ -1,0 +1,9 @@
+{
+  "name": "netlify",
+  "version": "1.0.0",
+  "description": "Deploys, sites and forms",
+  "author": {
+    "name": "Netlify"
+  },
+  "homepage": "https://github.com/netlify/netlify-mcp"
+}

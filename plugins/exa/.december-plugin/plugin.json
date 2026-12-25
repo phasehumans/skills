@@ -1,0 +1,9 @@
+{
+  "name": "exa",
+  "version": "1.0.0",
+  "description": "Web search and page content",
+  "author": {
+    "name": "Exa"
+  },
+  "homepage": "https://docs.exa.ai/reference/exa-mcp"
+}

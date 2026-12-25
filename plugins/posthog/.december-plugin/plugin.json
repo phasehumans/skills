@@ -1,0 +1,9 @@
+{
+  "name": "posthog",
+  "version": "1.0.0",
+  "description": "Product analytics and flags",
+  "author": {
+    "name": "PostHog"
+  },
+  "homepage": "https://posthog.com/docs/model-context-protocol/faq"
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "aws-lambda": {
+      "command": "uvx",
+      "args": [
+        "awslabs.lambda-tool-mcp-server@latest"
+      ]
+    }
+  }
+}

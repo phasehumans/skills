@@ -1,0 +1,17 @@
+{
+  "title": "Pulumi",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://app.pulumi.com/account/tokens",
+  "secrets": [
+    {
+      "name": "PULUMI_ACCESS_TOKEN",
+      "label": "Pulumi access token"
+    },
+    {
+      "name": "PULUMI_ORG",
+      "label": "Pulumi organization name",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Axiom",
+  "category": "Monitoring",
+  "keyUrl": "https://axiom.co/docs/reference/tokens",
+  "secrets": [
+    {
+      "name": "AXIOM_TOKEN",
+      "label": "Axiom API or personal token"
+    },
+    {
+      "name": "AXIOM_ORG_ID",
+      "label": "Axiom organization ID",
+      "setting": true
+    }
+  ]
+}

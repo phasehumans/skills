@@ -1,0 +1,17 @@
+{
+  "title": "CockroachDB",
+  "category": "Databases",
+  "keyUrl": "https://cockroachlabs.cloud",
+  "secrets": [
+    {
+      "name": "COCKROACHDB_API_KEY",
+      "label": "Service account API key"
+    },
+    {
+      "name": "COCKROACHDB_CLUSTER_ID",
+      "label": "Cluster ID to scope to",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

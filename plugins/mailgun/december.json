@@ -1,0 +1,17 @@
+{
+  "title": "Mailgun",
+  "category": "Content & email",
+  "keyUrl": "https://app.mailgun.com/settings/api_security",
+  "secrets": [
+    {
+      "name": "MAILGUN_API_KEY",
+      "label": "Mailgun API key"
+    },
+    {
+      "name": "MAILGUN_API_REGION",
+      "label": "Region: us or eu",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

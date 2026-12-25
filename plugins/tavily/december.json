@@ -1,0 +1,11 @@
+{
+  "title": "Tavily",
+  "category": "Search & docs",
+  "keyUrl": "https://app.tavily.com",
+  "secrets": [
+    {
+      "name": "TAVILY_API_KEY",
+      "label": "Tavily API key"
+    }
+  ]
+}

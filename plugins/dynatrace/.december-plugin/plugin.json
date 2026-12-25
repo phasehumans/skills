@@ -1,0 +1,9 @@
+{
+  "name": "dynatrace",
+  "version": "1.0.0",
+  "description": "Logs, problems and DQL",
+  "author": {
+    "name": "Dynatrace"
+  },
+  "homepage": "https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server"
+}

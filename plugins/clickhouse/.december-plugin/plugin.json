@@ -1,0 +1,9 @@
+{
+  "name": "clickhouse",
+  "version": "1.0.0",
+  "description": "Analytical SQL queries",
+  "author": {
+    "name": "ClickHouse"
+  },
+  "homepage": "https://github.com/ClickHouse/mcp-clickhouse"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Terraform",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://app.terraform.io/app/settings/tokens",
+  "secrets": [
+    {
+      "name": "TFE_TOKEN",
+      "label": "HCP Terraform API token"
+    }
+  ]
+}

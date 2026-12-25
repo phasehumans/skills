@@ -1,0 +1,9 @@
+{
+  "name": "planetscale",
+  "version": "1.1.0",
+  "description": "MySQL and Postgres databases",
+  "author": {
+    "name": "PlanetScale"
+  },
+  "homepage": "https://planetscale.com/docs/connect/mcp/service-tokens"
+}

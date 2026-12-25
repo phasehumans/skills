@@ -1,0 +1,9 @@
+{
+  "name": "elastic",
+  "version": "1.0.0",
+  "description": "Kibana search and analytics",
+  "author": {
+    "name": "Elastic"
+  },
+  "homepage": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server"
+}

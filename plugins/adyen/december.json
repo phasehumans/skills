@@ -1,0 +1,11 @@
+{
+  "title": "Adyen",
+  "category": "Payments",
+  "keyUrl": "https://ca-test.adyen.com/",
+  "secrets": [
+    {
+      "name": "ADYEN_API_KEY",
+      "label": "Adyen API key (test)"
+    }
+  ]
+}

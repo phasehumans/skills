@@ -1,0 +1,11 @@
+{
+  "title": "Replicate",
+  "category": "AI & data",
+  "keyUrl": "https://replicate.com/account/api-tokens",
+  "secrets": [
+    {
+      "name": "REPLICATE_API_TOKEN",
+      "label": "Replicate API token"
+    }
+  ]
+}

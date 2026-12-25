@@ -1,0 +1,21 @@
+{
+  "title": "Appwrite",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://cloud.appwrite.io/console",
+  "secrets": [
+    {
+      "name": "APPWRITE_ENDPOINT",
+      "label": "Appwrite API endpoint URL (/v1)",
+      "setting": true
+    },
+    {
+      "name": "APPWRITE_PROJECT_ID",
+      "label": "Appwrite project ID",
+      "setting": true
+    },
+    {
+      "name": "APPWRITE_API_KEY",
+      "label": "Appwrite project API key"
+    }
+  ]
+}

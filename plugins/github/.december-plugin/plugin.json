@@ -1,0 +1,9 @@
+{
+  "name": "github",
+  "version": "1.2.0",
+  "description": "Repos, issues and pull requests",
+  "author": {
+    "name": "GitHub"
+  },
+  "homepage": "https://github.com/github/github-mcp-server"
+}

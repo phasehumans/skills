@@ -1,0 +1,15 @@
+{
+  "title": "Grafana",
+  "category": "Monitoring",
+  "secrets": [
+    {
+      "name": "GRAFANA_URL",
+      "label": "Grafana instance URL",
+      "setting": true
+    },
+    {
+      "name": "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+      "label": "Grafana service account token"
+    }
+  ]
+}

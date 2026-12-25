@@ -1,0 +1,11 @@
+{
+  "title": "GitHub",
+  "category": "Code & CI",
+  "keyUrl": "https://github.com/settings/personal-access-tokens/new",
+  "secrets": [
+    {
+      "name": "GITHUB_PERSONAL_ACCESS_TOKEN",
+      "label": "GitHub personal access token"
+    }
+  ]
+}

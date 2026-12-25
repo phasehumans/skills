@@ -1,0 +1,16 @@
+{
+  "title": "Supabase",
+  "category": "Databases",
+  "keyUrl": "https://supabase.com/dashboard/account/tokens",
+  "secrets": [
+    {
+      "name": "SUPABASE_ACCESS_TOKEN",
+      "label": "Supabase personal access token"
+    },
+    {
+      "name": "SUPABASE_PROJECT_REF",
+      "label": "Supabase project ref",
+      "setting": true
+    }
+  ]
+}

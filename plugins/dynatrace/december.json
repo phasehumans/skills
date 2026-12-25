@@ -1,0 +1,15 @@
+{
+  "title": "Dynatrace",
+  "category": "Monitoring",
+  "secrets": [
+    {
+      "name": "DYNATRACE_ENV_HOST",
+      "label": "Environment host, e.g. abc12345.apps.dynatrace.com",
+      "setting": true
+    },
+    {
+      "name": "DYNATRACE_PLATFORM_TOKEN",
+      "label": "Dynatrace platform token"
+    }
+  ]
+}

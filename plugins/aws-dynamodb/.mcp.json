@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "aws-dynamodb": {
+      "command": "uvx",
+      "args": [
+        "awslabs.dynamodb-mcp-server@latest"
+      ]
+    }
+  }
+}

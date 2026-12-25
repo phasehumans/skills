@@ -1,0 +1,10 @@
+{
+  "name": "architecture",
+  "version": "1.0.0",
+  "description": "Deep modules and a shared language",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://trydecember.com/docs/skills/",
+  "license": "MIT"
+}

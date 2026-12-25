@@ -1,0 +1,9 @@
+{
+  "name": "parallel",
+  "version": "1.0.0",
+  "description": "Web search and research",
+  "author": {
+    "name": "Parallel"
+  },
+  "homepage": "https://docs.parallel.ai/integrations/mcp/search-mcp"
+}

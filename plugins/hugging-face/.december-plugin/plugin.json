@@ -1,0 +1,9 @@
+{
+  "name": "hugging-face",
+  "version": "1.0.0",
+  "description": "Models, datasets and Spaces",
+  "author": {
+    "name": "Hugging Face"
+  },
+  "homepage": "https://github.com/huggingface/hf-mcp-server"
+}

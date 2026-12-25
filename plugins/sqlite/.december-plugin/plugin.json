@@ -1,0 +1,9 @@
+{
+  "name": "sqlite",
+  "version": "1.0.0",
+  "description": "Query a local SQLite file",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite"
+}

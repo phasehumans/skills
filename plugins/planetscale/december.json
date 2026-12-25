@@ -1,0 +1,11 @@
+{
+  "title": "PlanetScale",
+  "category": "Databases",
+  "keyUrl": "https://planetscale.com/docs/connect/mcp/service-tokens",
+  "secrets": [
+    {
+      "name": "PLANETSCALE_API_TOKEN",
+      "label": "PlanetScale service token (pscale_tkn_)"
+    }
+  ]
+}

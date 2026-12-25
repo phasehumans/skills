@@ -1,0 +1,11 @@
+{
+  "title": "PostHog",
+  "category": "Monitoring",
+  "keyUrl": "https://app.posthog.com/settings/user-api-keys?preset=mcp_server",
+  "secrets": [
+    {
+      "name": "POSTHOG_API_KEY",
+      "label": "PostHog personal API key"
+    }
+  ]
+}

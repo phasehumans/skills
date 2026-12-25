@@ -1,0 +1,10 @@
+{
+  "name": "xlsx",
+  "version": "1.0.0",
+  "description": "Make and edit spreadsheets",
+  "author": {
+    "name": "Anthropic"
+  },
+  "homepage": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0"
+}

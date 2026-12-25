@@ -1,0 +1,9 @@
+{
+  "name": "google-maps",
+  "version": "1.0.0",
+  "description": "Places, routes and geocoding",
+  "author": {
+    "name": "Google"
+  },
+  "homepage": "https://developers.google.com/maps/ai/grounding-lite"
+}

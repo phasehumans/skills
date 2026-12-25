@@ -1,0 +1,9 @@
+{
+  "name": "splunk",
+  "version": "1.0.0",
+  "description": "SPL searches and indexes",
+  "author": {
+    "name": "Splunk (Cisco)"
+  },
+  "homepage": "https://help.splunk.com/en/splunk-cloud-platform/mcp-server-for-splunk-platform/1.1/connecting-to-the-mcp-server-and-settings"
+}

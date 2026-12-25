@@ -1,0 +1,11 @@
+{
+  "title": "Firecrawl",
+  "category": "Search & docs",
+  "keyUrl": "https://www.firecrawl.dev/app/api-keys",
+  "secrets": [
+    {
+      "name": "FIRECRAWL_API_KEY",
+      "label": "Firecrawl API key"
+    }
+  ]
+}

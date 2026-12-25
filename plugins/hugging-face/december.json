@@ -1,0 +1,11 @@
+{
+  "title": "Hugging Face",
+  "category": "AI & data",
+  "keyUrl": "https://huggingface.co/settings/tokens",
+  "secrets": [
+    {
+      "name": "HF_TOKEN",
+      "label": "Hugging Face access token"
+    }
+  ]
+}

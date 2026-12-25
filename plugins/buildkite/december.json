@@ -1,0 +1,11 @@
+{
+  "title": "Buildkite",
+  "category": "Code & CI",
+  "keyUrl": "https://buildkite.com/user/api-access-tokens",
+  "secrets": [
+    {
+      "name": "BUILDKITE_API_TOKEN",
+      "label": "Buildkite API access token"
+    }
+  ]
+}

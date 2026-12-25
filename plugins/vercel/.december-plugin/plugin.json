@@ -1,0 +1,9 @@
+{
+  "name": "vercel",
+  "version": "1.0.0",
+  "description": "Builds, logs and deployments",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://vercel.com/docs/cli"
+}

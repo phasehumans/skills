@@ -1,0 +1,11 @@
+{
+  "title": "Render",
+  "category": "Cloud & deploys",
+  "keyUrl": "https://dashboard.render.com/u/settings?add-api-key",
+  "secrets": [
+    {
+      "name": "RENDER_API_KEY",
+      "label": "Render API key"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "docx",
+  "version": "1.0.0",
+  "description": "Make and edit Word documents",
+  "author": {
+    "name": "Anthropic"
+  },
+  "homepage": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0"
+}

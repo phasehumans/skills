@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "appwrite": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-appwrite"
+      ]
+    }
+  }
+}

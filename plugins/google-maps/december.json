@@ -1,0 +1,11 @@
+{
+  "title": "Google Maps",
+  "category": "AI & data",
+  "keyUrl": "https://console.cloud.google.com/google/maps-apis/credentials",
+  "secrets": [
+    {
+      "name": "GOOGLE_MAPS_API_KEY",
+      "label": "Google Maps Platform API key"
+    }
+  ]
+}

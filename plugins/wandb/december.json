@@ -1,0 +1,11 @@
+{
+  "title": "Weights & Biases",
+  "category": "AI & data",
+  "keyUrl": "https://wandb.ai/authorize",
+  "secrets": [
+    {
+      "name": "WANDB_API_KEY",
+      "label": "W&B API key"
+    }
+  ]
+}

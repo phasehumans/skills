@@ -1,0 +1,9 @@
+{
+  "name": "wandb",
+  "version": "1.0.0",
+  "description": "Runs, metrics and reports",
+  "author": {
+    "name": "Weights & Biases (CoreWeave)"
+  },
+  "homepage": "https://docs.coreweave.com/platform/mcp-server"
+}

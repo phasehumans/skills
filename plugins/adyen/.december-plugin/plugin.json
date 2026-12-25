@@ -1,0 +1,9 @@
+{
+  "name": "adyen",
+  "version": "1.0.0",
+  "description": "Payments and payment links",
+  "author": {
+    "name": "Adyen"
+  },
+  "homepage": "https://github.com/Adyen/adyen-mcp"
+}

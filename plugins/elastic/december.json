@@ -1,0 +1,16 @@
+{
+  "title": "Elastic",
+  "category": "Monitoring",
+  "keyUrl": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/api-keys",
+  "secrets": [
+    {
+      "name": "KIBANA_URL",
+      "label": "Kibana URL with https://",
+      "setting": true
+    },
+    {
+      "name": "ELASTIC_API_KEY",
+      "label": "Elastic API key (encoded)"
+    }
+  ]
+}

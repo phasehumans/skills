@@ -1,0 +1,9 @@
+{
+  "name": "upstash",
+  "version": "1.0.0",
+  "description": "Redis and QStash",
+  "author": {
+    "name": "Upstash"
+  },
+  "homepage": "https://github.com/upstash/mcp-server"
+}

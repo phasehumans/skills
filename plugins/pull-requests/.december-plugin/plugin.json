@@ -1,0 +1,10 @@
+{
+  "name": "pull-requests",
+  "version": "1.0.0",
+  "description": "Reviews, red checks and conflicts",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://trydecember.com/docs/skills/",
+  "license": "MIT"
+}

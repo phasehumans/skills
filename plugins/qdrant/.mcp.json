@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "qdrant": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-qdrant"
+      ],
+      "env": {
+        "COLLECTION_NAME": "${QDRANT_COLLECTION_NAME}"
+      }
+    }
+  }
+}

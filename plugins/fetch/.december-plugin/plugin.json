@@ -1,0 +1,9 @@
+{
+  "name": "fetch",
+  "version": "1.0.0",
+  "description": "Web pages as markdown",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch"
+}

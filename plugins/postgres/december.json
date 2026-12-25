@@ -1,0 +1,11 @@
+{
+  "title": "PostgreSQL",
+  "category": "Databases",
+  "secrets": [
+    {
+      "name": "POSTGRES_URL",
+      "label": "Postgres connection string"
+    }
+  ],
+  "defaultScope": "project"
+}

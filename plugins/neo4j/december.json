@@ -1,0 +1,32 @@
+{
+  "title": "Neo4j",
+  "category": "Databases",
+  "secrets": [
+    {
+      "name": "NEO4J_URI",
+      "label": "Neo4j bolt or neo4j+s URI",
+      "setting": true
+    },
+    {
+      "name": "NEO4J_USERNAME",
+      "label": "Neo4j username",
+      "setting": true
+    },
+    {
+      "name": "NEO4J_PASSWORD",
+      "label": "Neo4j password"
+    },
+    {
+      "name": "NEO4J_DATABASE",
+      "label": "Database name, default neo4j",
+      "setting": true,
+      "optional": true
+    },
+    {
+      "name": "NEO4J_READ_ONLY",
+      "label": "true for read-only queries",
+      "setting": true,
+      "optional": true
+    }
+  ]
+}

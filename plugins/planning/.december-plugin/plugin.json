@@ -1,0 +1,10 @@
+{
+  "name": "planning",
+  "version": "1.0.0",
+  "description": "From an idea to a spec and tickets",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://trydecember.com/docs/skills/",
+  "license": "MIT"
+}

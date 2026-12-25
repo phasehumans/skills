@@ -1,0 +1,9 @@
+{
+  "name": "azure",
+  "version": "1.0.0",
+  "description": "Azure resources and services",
+  "author": {
+    "name": "Microsoft"
+  },
+  "homepage": "https://github.com/microsoft/mcp/blob/main/docs/Authentication.md"
+}

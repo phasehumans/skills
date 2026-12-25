@@ -1,0 +1,16 @@
+{
+  "title": "PayPal",
+  "category": "Payments",
+  "keyUrl": "https://developer.paypal.com/dashboard/applications",
+  "secrets": [
+    {
+      "name": "PAYPAL_ACCESS_TOKEN",
+      "label": "PayPal REST access token"
+    },
+    {
+      "name": "PAYPAL_ENVIRONMENT",
+      "label": "SANDBOX or PRODUCTION",
+      "setting": true
+    }
+  ]
+}

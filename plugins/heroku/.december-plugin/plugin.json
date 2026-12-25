@@ -1,0 +1,9 @@
+{
+  "name": "heroku",
+  "version": "1.0.0",
+  "description": "Apps, dynos and logs",
+  "author": {
+    "name": "Heroku (Salesforce)"
+  },
+  "homepage": "https://github.com/heroku/heroku-mcp-server"
+}

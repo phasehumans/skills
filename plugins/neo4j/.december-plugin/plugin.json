@@ -1,0 +1,9 @@
+{
+  "name": "neo4j",
+  "version": "1.0.0",
+  "description": "Cypher graph queries",
+  "author": {
+    "name": "Neo4j (Labs, neo4j-contrib)"
+  },
+  "homepage": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher"
+}

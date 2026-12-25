@@ -1,0 +1,9 @@
+{
+  "name": "postgres",
+  "version": "1.2.0",
+  "description": "Read-only queries and schema",
+  "author": {
+    "name": "Model Context Protocol"
+  },
+  "homepage": "https://www.npmjs.com/package/@modelcontextprotocol/server-postgres"
+}

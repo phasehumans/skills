@@ -1,0 +1,9 @@
+{
+  "name": "datadog",
+  "version": "1.0.0",
+  "description": "Logs, metrics and monitors",
+  "author": {
+    "name": "Datadog"
+  },
+  "homepage": "https://docs.datadoghq.com/bits_ai/mcp_server/setup/"
+}

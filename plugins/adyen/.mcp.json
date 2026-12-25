@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "adyen": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@adyen/mcp",
+        "--env=TEST"
+      ]
+    }
+  }
+}

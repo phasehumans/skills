@@ -1,0 +1,10 @@
+{
+  "name": "december",
+  "version": "1.0.0",
+  "description": "The skills of every December session",
+  "author": {
+    "name": "December"
+  },
+  "homepage": "https://trydecember.com/docs/skills/",
+  "license": "MIT"
+}

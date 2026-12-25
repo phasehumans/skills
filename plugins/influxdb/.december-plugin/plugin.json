@@ -1,0 +1,9 @@
+{
+  "name": "influxdb",
+  "version": "1.0.0",
+  "description": "Time series queries",
+  "author": {
+    "name": "InfluxData"
+  },
+  "homepage": "https://github.com/influxdata/influxdb3_mcp_server"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "grafana",
+  "version": "1.0.0",
+  "description": "Dashboards, alerts and queries",
+  "author": {
+    "name": "Grafana Labs"
+  },
+  "homepage": "https://github.com/grafana/mcp-grafana"
+}

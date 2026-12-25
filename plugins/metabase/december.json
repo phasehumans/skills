@@ -1,0 +1,16 @@
+{
+  "title": "Metabase",
+  "category": "AI & data",
+  "keyUrl": "https://www.metabase.com/docs/latest/people-and-groups/api-keys",
+  "secrets": [
+    {
+      "name": "METABASE_URL",
+      "label": "Metabase instance URL",
+      "setting": true
+    },
+    {
+      "name": "METABASE_API_KEY",
+      "label": "Metabase API key"
+    }
+  ]
+}
