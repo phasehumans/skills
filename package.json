@@ -1,6 +1,6 @@
 {
   "name": "@trydecember/skills",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Skills, plugins and connections for coding agents.",
   "homepage": "https://trydecember.com/docs/skills",
   "bugs": {
