@@ -1,22 +1,23 @@
 import assert from 'node:assert/strict'
 import { execFileSync, spawnSync } from 'node:child_process'
 import fs from 'node:fs'
+import type { AddressInfo } from 'node:net'
 import path from 'node:path'
 import { test } from 'node:test'
 
-import { checkSkill } from '../plugins/builders/skills/create-skill/scripts/check-skill.mjs'
-import { readPlugins, root, vendor } from '../scripts/lib.mjs'
+import { checkSkill } from '../plugins/builders/skills/create-skill/scripts/check-skill.mts'
+import { readPlugins, root, vendor } from '../scripts/lib.ts'
 
 const plugins = readPlugins()
-const node = (file, ...args) => spawnSync(process.execPath, [path.join(root, file), ...args], { encoding: 'utf8' })
-const walk = (dir) =>
+const node = (file: string, ...args: string[]) => spawnSync(process.execPath, [path.join(root, file), ...args], { encoding: 'utf8' })
+const walk = (dir: string): string[] =>
     fs.readdirSync(dir, { withFileTypes: true }).flatMap((item) => {
         const full = path.join(dir, item.name)
         return item.isDirectory() ? walk(full) : [full]
     })
 
 test('the marketplace file is up to date', () => {
-    execFileSync(process.execPath, [path.join(root, 'scripts/build.mjs'), '--check'])
+    execFileSync(process.execPath, [path.join(root, 'scripts/build.ts'), '--check'])
 })
 
 test('each plugin has what the marketplace shows', () => {
@@ -33,7 +34,7 @@ test('each plugin has what the marketplace shows', () => {
 test('each secret that a server reads is in the plugin', () => {
     for (const { name, december, mcpServers } of plugins) {
         const secrets = (december.secrets ?? []).map((secret) => secret.name)
-        for (const [, secret] of JSON.stringify(mcpServers).matchAll(/\$\{([A-Z0-9_]+)\}/g)) {
+        for (const [, secret = ''] of JSON.stringify(mcpServers).matchAll(/\$\{([A-Z0-9_]+)\}/g)) {
             assert.ok(secrets.includes(secret), `${name} reads ${secret}`)
         }
     }
@@ -42,7 +43,7 @@ test('each secret that a server reads is in the plugin', () => {
 test('our skills follow the format, with no warnings', () => {
     for (const { skills } of plugins) {
         for (const skill of skills.filter((item) => item.dir && !item.from)) {
-            const { errors, warnings } = checkSkill(skill.dir)
+            const { errors, warnings } = checkSkill(skill.dir!)
             assert.deepEqual([...errors, ...warnings], [], skill.dir)
         }
     }
@@ -51,15 +52,15 @@ test('our skills follow the format, with no warnings', () => {
 test('copied skills load: a name, a description, no link out of the folder', () => {
     for (const { skills } of plugins) {
         for (const skill of skills.filter((item) => item.from)) {
-            assert.equal(skill.name, path.basename(skill.dir))
+            assert.equal(skill.name, path.basename(skill.dir!))
             assert.ok(skill.description.length > 0 && skill.description.length <= 1024, skill.name)
-            for (const file of walk(skill.dir)) assert.ok(!fs.lstatSync(file).isSymbolicLink(), file)
+            for (const file of walk(skill.dir!)) assert.ok(!fs.lstatSync(file).isSymbolicLink(), file)
         }
     }
 })
 
 test('no two plugins of ours have a skill with the same name', () => {
-    const seen = new Map()
+    const seen = new Map<string, string>()
     for (const { name, skills } of plugins) {
         for (const skill of skills.filter((item) => item.dir)) {
             assert.ok(!seen.has(skill.name), `${skill.name} is in ${seen.get(skill.name)} and ${name}`)
@@ -70,7 +71,8 @@ test('no two plugins of ours have a skill with the same name', () => {
 
 test('the core plugin has only single files: December keeps it in the program', () => {
     const core = plugins.find((plugin) => plugin.name === 'december')
-    for (const skill of core.skills) assert.deepEqual(fs.readdirSync(skill.dir), ['SKILL.md'])
+    assert.ok(core)
+    for (const skill of core.skills) assert.deepEqual(fs.readdirSync(skill.dir!), ['SKILL.md'])
 })
 
 test('each copied repository has its licence next to its skills', () => {
@@ -84,8 +86,13 @@ test('each copied repository has its licence next to its skills', () => {
     }
 })
 
+test('the code of this repository is TypeScript', () => {
+    const files = ['scripts', 'test', 'plugins'].flatMap((dir) => walk(path.join(root, dir)))
+    assert.deepEqual(files.filter((file) => /\.(py|c?js|mjs|jsx)$/.test(file)), [])
+})
+
 test('contrast gives the numbers of WCAG', () => {
-    const file = 'plugins/frontend/skills/accessibility-check/scripts/contrast.mjs'
+    const file = 'plugins/frontend/skills/accessibility-check/scripts/contrast.mts'
     assert.match(node(file, '#000', '#fff').stdout, /^21\.00:1/)
     // 4.478 must not become 4.5
     assert.match(node(file, '#777777', '#ffffff').stdout, /^4\.47:1\ntext \(4\.5\) +FAIL/)
@@ -93,7 +100,7 @@ test('contrast gives the numbers of WCAG', () => {
 })
 
 test('with-server waits for the server, gives the exit code, and stops the server', async () => {
-    const file = 'plugins/frontend/skills/test-web-app/scripts/with-server.mjs'
+    const file = 'plugins/frontend/skills/test-web-app/scripts/with-server.mts'
     const port = 20000 + (process.pid % 20000)
     const url = `http://127.0.0.1:${port}`
     const server = `node -e "setTimeout(() => require('http').createServer((q, r) => r.end('hi')).listen(${port}, '127.0.0.1'), 300)"`
@@ -104,12 +111,12 @@ test('with-server waits for the server, gives the exit code, and stops the serve
     assert.equal(node(file, '--start', 'exit 4', '--url', url, '--timeout', '5', '--', 'true').status, 1)
 })
 
-test('sentry.mjs reads an issue and prints the lines of the project first', async () => {
+test('sentry reads an issue and prints the lines of the project first', async () => {
     const { createServer } = await import('node:http')
     const { execFile } = await import('node:child_process')
-    const frame = (file, inApp) => ({ filename: file, lineNo: 7, function: 'run', inApp, context: [[7, 'boom()']] })
-    const seen = []
-    const answers = {
+    const frame = (file: string, inApp: boolean) => ({ filename: file, lineNo: 7, function: 'run', inApp, context: [[7, 'boom()']] })
+    const seen: (string | undefined)[][] = []
+    const answers: Record<string, unknown> = {
         '/api/0/organizations/acme/shortids/WEB-1/': { groupId: '42' },
         '/api/0/organizations/acme/issues/42/': { shortId: 'WEB-1', title: 'TypeError', status: 'unresolved', userCount: 3, count: '9' },
         '/api/0/organizations/acme/issues/42/events/recommended/': {
@@ -119,15 +126,15 @@ test('sentry.mjs reads an issue and prints the lines of the project first', asyn
     }
     const server = createServer((request, response) => {
         seen.push([request.method, request.headers.authorization])
-        const body = answers[request.url.split('?')[0]]
+        const body = answers[(request.url ?? '').split('?')[0] ?? '']
         response.statusCode = body ? 200 : 404
         response.end(JSON.stringify(body ?? {}))
     })
-    await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve))
-    const env = { ...process.env, SENTRY_AUTH_TOKEN: 't', SENTRY_ORG: 'acme', SENTRY_URL: `http://127.0.0.1:${server.address().port}` }
-    const file = path.join(root, 'plugins/sentry/skills/fix-sentry-issue/scripts/sentry.mjs')
-    const run = (...args) =>
-        new Promise((resolve) => execFile(process.execPath, [file, ...args], { env }, (error, stdout, stderr) => resolve({ code: error?.code ?? 0, stdout, stderr })))
+    await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve))
+    const env = { ...process.env, SENTRY_AUTH_TOKEN: 't', SENTRY_ORG: 'acme', SENTRY_URL: `http://127.0.0.1:${(server.address() as AddressInfo).port}` }
+    const file = path.join(root, 'plugins/sentry/skills/fix-sentry-issue/scripts/sentry.mts')
+    const run = (...args: string[]) =>
+        new Promise<{ code: unknown; stdout: string; stderr: string }>((resolve) => execFile(process.execPath, [file, ...args], { env }, (error, stdout, stderr) => resolve({ code: error?.code ?? 0, stdout, stderr })))
     try {
         const shown = await run('show', 'WEB-1')
         assert.equal(shown.code, 0, shown.stderr)

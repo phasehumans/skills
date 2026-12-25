@@ -1,34 +1,34 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 // Checks a skill folder against the Agent Skills format (agentskills.io) and a few habits of
 // skills that work. Exit code 1 when something must be fixed.
 //
-//   node check-skill.mjs path/to/skill
+//   bun check-skill.mts path/to/skill
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 /** the front matter of a SKILL.md: one line values, and folded (>) or literal (|) blocks */
-export const readFrontMatter = (text) => {
+export const readFrontMatter = (text: string): { fields: Record<string, string>; body: string } | null => {
     const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/.exec(text)
     if (!match) return null
-    const fields = {}
-    let key = null
-    for (const line of match[1].split(/\r?\n/)) {
+    const fields: Record<string, string> = {}
+    let key = ''
+    for (const line of (match[1] ?? '').split(/\r?\n/)) {
         const top = /^([A-Za-z0-9_-]+):\s*(.*)$/.exec(line)
         if (top) {
-            key = top[1]
-            const value = top[2].trim()
+            key = top[1] ?? ''
+            const value = (top[2] ?? '').trim()
             fields[key] = /^[>|]-?$/.test(value) ? '' : value.replace(/^(["'])(.*)\1$/, '$2')
         } else if (key && /^\s+\S/.test(line)) {
             fields[key] = `${fields[key]} ${line.trim()}`.trim()
         }
     }
-    return { fields, body: match[2] }
+    return { fields, body: match[2] ?? '' }
 }
 
-export const checkSkill = (dir) => {
-    const errors = []
-    const warnings = []
+export const checkSkill = (dir: string): { errors: string[]; warnings: string[] } => {
+    const errors: string[] = []
+    const warnings: string[] = []
     const file = path.join(dir, 'SKILL.md')
     if (!fs.existsSync(file)) return { errors: ['There is no SKILL.md.'], warnings }
     const text = fs.readFileSync(file, 'utf8')
@@ -52,7 +52,7 @@ export const checkSkill = (dir) => {
 
     // files that the steps name must be there
     const named = new Set(
-        [...parsed.body.matchAll(/(?:^|[\s(`"'])((?:scripts|references|assets|examples)\/[\w./-]*\w)/g)].map((m) => m[1])
+        [...parsed.body.matchAll(/(?:^|[\s(`"'])((?:scripts|references|assets|examples)\/[\w./-]*\w)/g)].map((m) => m[1] ?? '')
     )
     for (const relative of named) {
         if (!relative.includes('.') || /<|\*/.test(relative)) continue
@@ -71,7 +71,7 @@ export const checkSkill = (dir) => {
 if (process.argv[1] && import.meta.url === pathToFileURL(fs.realpathSync(process.argv[1])).href) {
     const dir = process.argv[2]
     if (!dir) {
-        console.error('Usage: check-skill.mjs <skill folder>')
+        console.error('Usage: check-skill.mts <skill folder>')
         process.exit(2)
     }
     const { errors, warnings } = checkSkill(dir)

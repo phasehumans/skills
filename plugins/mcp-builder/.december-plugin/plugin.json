@@ -1,0 +1,10 @@
+{
+  "name": "mcp-builder",
+  "version": "1.0.0",
+  "description": "Plan, write and test an MCP server",
+  "author": {
+    "name": "Anthropic"
+  },
+  "homepage": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0"
+}

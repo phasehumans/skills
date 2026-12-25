@@ -150,24 +150,6 @@
       ]
     },
     {
-      "plugin": "builders",
-      "repo": "anthropics/skills",
-      "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
-      "license": "Apache-2.0",
-      "skills": [
-        "skills/mcp-builder"
-      ]
-    },
-    {
-      "plugin": "slack",
-      "repo": "anthropics/skills",
-      "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
-      "license": "Apache-2.0",
-      "skills": [
-        "skills/slack-gif-creator"
-      ]
-    },
-    {
       "plugin": "productivity",
       "repo": "anthropics/skills",
       "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
@@ -441,6 +423,36 @@
         {
           "name": "writing-for-agents",
           "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md."
+        }
+      ]
+    },
+    {
+      "plugin": "mcp-builder",
+      "repo": "anthropics/skills",
+      "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "license": "Apache-2.0",
+      "skills": [
+        "skills/mcp-builder"
+      ],
+      "found": [
+        {
+          "name": "mcp-builder",
+          "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK)."
+        }
+      ]
+    },
+    {
+      "plugin": "slack-gif-creator",
+      "repo": "anthropics/skills",
+      "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "license": "Apache-2.0",
+      "skills": [
+        "skills/slack-gif-creator"
+      ],
+      "found": [
+        {
+          "name": "slack-gif-creator",
+          "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.\""
         }
       ]
     }
