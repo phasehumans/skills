@@ -42,11 +42,15 @@ const answers = async (url: string) => {
 
 const windows = process.platform === 'win32'
 const servers: ChildProcess[] = []
+let check: ChildProcess | undefined
+// a process that a signal stopped has no exit code
+const ended = (child: ChildProcess) => child.exitCode !== null || child.signalCode !== null
 let output = ''
 
 const stop = () => {
+    if (check && !ended(check)) check.kill('SIGTERM')
     for (const server of servers) {
-        if (server.exitCode !== null || server.pid === undefined) continue
+        if (ended(server) || server.pid === undefined) continue
         try {
             // the whole group: "npm run dev" starts more processes
             if (windows) spawn('taskkill', ['/pid', String(server.pid), '/t', '/f'])
@@ -78,9 +82,9 @@ for (const start of starts) {
 const end = Date.now() + timeout * 1000
 for (const url of urls) {
     while (!(await answers(url))) {
-        const dead = servers.find((server) => server.exitCode !== null)
+        const dead = servers.find(ended)
         if (dead || Date.now() > end) {
-            console.error(dead ? `A server stopped with code ${dead.exitCode}.` : `${url} did not answer in ${timeout} seconds.`)
+            console.error(dead ? `A server stopped with ${dead.signalCode ?? `code ${dead.exitCode}`}.` : `${url} did not answer in ${timeout} seconds.`)
             console.error(output)
             finish(1)
         }
@@ -88,9 +92,9 @@ for (const url of urls) {
     }
 }
 
-const run = spawn(program, programArgs, { stdio: 'inherit', shell: windows })
-run.on('error', (error) => {
+check = spawn(program, programArgs, { stdio: 'inherit', shell: windows })
+check.on('error', (error) => {
     console.error(error.message)
     finish(1)
 })
-run.on('exit', (code) => finish(code ?? 1))
+check.on('exit', (code) => finish(code ?? 1))

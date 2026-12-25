@@ -29,7 +29,7 @@ type Entries = {
     exception: { values?: { type: string; value?: string; stacktrace?: { frames?: Frame[] } }[] }
     request: { method?: string; url?: string }
     breadcrumbs: {
-        values?: { timestamp?: string; category?: string; type?: string; message?: string; data?: unknown }[]
+        values?: { timestamp?: string | number; category?: string; type?: string; message?: string; data?: unknown }[]
     }
 }
 type SentryEvent = {
@@ -70,7 +70,12 @@ const get = async <T,>(path: string, params: Record<string, string> = {}): Promi
     if (!response.ok) stop(`Sentry answered ${response.status}.`)
     return (await response.json()) as T
 }
-const day = (value?: string) => (value ? value.slice(0, 16).replace('T', ' ') : '?')
+// a time is text, or a number of seconds in some events
+const day = (value: unknown) => {
+    if (!value) return '?'
+    const text = typeof value === 'number' ? new Date(value * 1000).toISOString() : String(value)
+    return text.slice(0, 16).replace('T', ' ')
+}
 const short = (value: unknown, limit = 300) => {
     const text = typeof value === 'string' ? value : JSON.stringify(value ?? '')
     return text.length > limit ? `${text.slice(0, limit)}...` : text

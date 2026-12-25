@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict'
-import { execFileSync, spawnSync } from 'node:child_process'
+import { execFile, execFileSync, spawn, spawnSync } from 'node:child_process'
+import { once } from 'node:events'
 import fs from 'node:fs'
+import { createServer } from 'node:http'
 import type { AddressInfo } from 'node:net'
 import path from 'node:path'
 import { test } from 'node:test'
@@ -9,7 +11,10 @@ import { checkSkill } from '../plugins/builders/skills/create-skill/scripts/chec
 import { readPlugins, root, vendor } from '../scripts/lib.ts'
 
 const plugins = readPlugins()
-const node = (file: string, ...args: string[]) => spawnSync(process.execPath, [path.join(root, file), ...args], { encoding: 'utf8' })
+// the skills run their scripts with bun, or with node
+const runtimes = [process.execPath, ...(spawnSync('bun', ['--version']).status === 0 ? ['bun'] : [])]
+const start = (runtime: string, file: string, ...args: string[]) =>
+    spawnSync(runtime, [path.join(root, file), ...args], { encoding: 'utf8' })
 const walk = (dir: string): string[] =>
     fs.readdirSync(dir, { withFileTypes: true }).flatMap((item) => {
         const full = path.join(dir, item.name)
@@ -91,58 +96,114 @@ test('the code of this repository is TypeScript', () => {
     assert.deepEqual(files.filter((file) => /\.(py|c?js|mjs|jsx)$/.test(file)), [])
 })
 
-test('contrast gives the numbers of WCAG', () => {
-    const file = 'plugins/frontend/skills/accessibility-check/scripts/contrast.mts'
-    assert.match(node(file, '#000', '#fff').stdout, /^21\.00:1/)
-    // 4.478 must not become 4.5
-    assert.match(node(file, '#777777', '#ffffff').stdout, /^4\.47:1\ntext \(4\.5\) +FAIL/)
-    assert.equal(node(file, 'red', '#fff').status, 2)
-})
-
-test('with-server waits for the server, gives the exit code, and stops the server', async () => {
-    const file = 'plugins/frontend/skills/test-web-app/scripts/with-server.mts'
-    const port = 20000 + (process.pid % 20000)
-    const url = `http://127.0.0.1:${port}`
-    const server = `node -e "setTimeout(() => require('http').createServer((q, r) => r.end('hi')).listen(${port}, '127.0.0.1'), 300)"`
-    const check = `fetch('${url}').then((r) => r.text()).then((t) => process.exit(t === 'hi' ? 3 : 4))`
-    assert.equal(node(file, '--start', server, '--url', url, '--timeout', '20', '--', process.execPath, '-e', check).status, 3)
-    await new Promise((resolve) => setTimeout(resolve, 300))
-    await assert.rejects(fetch(url))
-    assert.equal(node(file, '--start', 'exit 4', '--url', url, '--timeout', '5', '--', 'true').status, 1)
-})
-
-test('sentry reads an issue and prints the lines of the project first', async () => {
-    const { createServer } = await import('node:http')
-    const { execFile } = await import('node:child_process')
-    const frame = (file: string, inApp: boolean) => ({ filename: file, lineNo: 7, function: 'run', inApp, context: [[7, 'boom()']] })
-    const seen: (string | undefined)[][] = []
-    const answers: Record<string, unknown> = {
-        '/api/0/organizations/acme/shortids/WEB-1/': { groupId: '42' },
-        '/api/0/organizations/acme/issues/42/': { shortId: 'WEB-1', title: 'TypeError', status: 'unresolved', userCount: 3, count: '9' },
-        '/api/0/organizations/acme/issues/42/events/recommended/': {
-            eventID: 'e1',
-            entries: [{ type: 'exception', data: { values: [{ type: 'TypeError', value: 'x', stacktrace: { frames: [frame('lib.js', false), frame('app.js', true)] } }] } }],
-        },
+const withServer = 'plugins/frontend/skills/test-web-app/scripts/with-server.mts'
+const freePort = async () => {
+    const server = createServer().listen(0, '127.0.0.1')
+    await once(server, 'listening')
+    const { port } = server.address() as AddressInfo
+    server.close()
+    return port
+}
+const serverAt = (url: string) =>
+    `node -e "setTimeout(() => require('http').createServer((q, r) => r.end('hi')).listen(${new URL(url).port}, '127.0.0.1'), 300)"`
+const until = async (done: () => boolean | Promise<boolean>) => {
+    for (const end = Date.now() + 5000; !(await done()); ) {
+        assert.ok(Date.now() < end, 'it did not stop in 5 seconds')
+        await new Promise((resolve) => setTimeout(resolve, 50))
     }
-    const server = createServer((request, response) => {
-        seen.push([request.method, request.headers.authorization])
-        const body = answers[(request.url ?? '').split('?')[0] ?? '']
-        response.statusCode = body ? 200 : 404
-        response.end(JSON.stringify(body ?? {}))
+}
+const gone = (url: string) => until(() => fetch(url).then(() => false, () => true))
+
+for (const runtime of runtimes) {
+    const label = path.basename(runtime)
+
+    test(`${label}: contrast gives the numbers of WCAG`, () => {
+        const file = 'plugins/frontend/skills/accessibility-check/scripts/contrast.mts'
+        assert.match(start(runtime, file, '#000', '#fff').stdout, /^21\.00:1/)
+        // 4.478 must not become 4.5
+        assert.match(start(runtime, file, '#777777', '#ffffff').stdout, /^4\.47:1\ntext \(4\.5\) +FAIL/)
+        assert.equal(start(runtime, file, 'red', '#fff').status, 2)
     })
-    await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve))
-    const env = { ...process.env, SENTRY_AUTH_TOKEN: 't', SENTRY_ORG: 'acme', SENTRY_URL: `http://127.0.0.1:${(server.address() as AddressInfo).port}` }
-    const file = path.join(root, 'plugins/sentry/skills/fix-sentry-issue/scripts/sentry.mts')
-    const run = (...args: string[]) =>
-        new Promise<{ code: unknown; stdout: string; stderr: string }>((resolve) => execFile(process.execPath, [file, ...args], { env }, (error, stdout, stderr) => resolve({ code: error?.code ?? 0, stdout, stderr })))
-    try {
-        const shown = await run('show', 'WEB-1')
-        assert.equal(shown.code, 0, shown.stderr)
-        assert.ok(shown.stdout.indexOf('* app.js:7') < shown.stdout.indexOf('lib.js:7'))
-        assert.match(shown.stdout, /> 7 boom\(\)/)
-        assert.equal((await run('show', '7')).code, 1)
-        assert.ok(seen.every(([method, auth]) => method === 'GET' && auth === 'Bearer t'))
-    } finally {
-        server.close()
-    }
-})
+
+    test(`${label}: check-skill accepts a good skill and refuses a folder with no SKILL.md`, () => {
+        const file = 'plugins/builders/skills/create-skill/scripts/check-skill.mts'
+        assert.equal(start(runtime, file, path.join(root, 'plugins/builders/skills/create-skill')).status, 0)
+        assert.equal(start(runtime, file, path.join(root, 'plugins')).status, 1)
+    })
+
+    test(`${label}: with-server waits for the server, gives the exit code, and stops the server`, async () => {
+        const url = `http://127.0.0.1:${await freePort()}`
+        const check = `fetch('${url}').then((r) => r.text()).then((t) => process.exit(t === 'hi' ? 3 : 4))`
+        const args = ['--start', serverAt(url), '--url', url, '--timeout', '20', '--', process.execPath, '-e', check]
+        assert.equal(start(runtime, withServer, ...args).status, 3)
+        await gone(url)
+    })
+
+    test(`${label}: with-server sees at once that a server stopped`, async () => {
+        const url = `http://127.0.0.1:${await freePort()}`
+        for (const command of ['exit 4', ...(process.platform === 'win32' ? [] : ['kill -9 $$'])]) {
+            const { status, stderr } = start(runtime, withServer, '--start', command, '--url', url, '--timeout', '20', '--', 'true')
+            assert.equal(status, 1)
+            assert.match(stderr, /A server stopped/)
+        }
+    })
+
+    test(`${label}: with-server also stops the command when it is stopped`, { skip: process.platform === 'win32' }, async () => {
+        const url = `http://127.0.0.1:${await freePort()}`
+        const code = `console.log(process.pid); setInterval(() => {}, 1000)`
+        const args = ['--start', serverAt(url), '--url', url, '--', process.execPath, '-e', code]
+        const child = spawn(runtime, [path.join(root, withServer), ...args], { stdio: ['ignore', 'pipe', 'inherit'] })
+        const [first] = (await once(child.stdout, 'data')) as [Buffer]
+        const pid = Number(first.toString())
+        child.kill('SIGTERM')
+        assert.equal((await once(child, 'exit'))[0], 143)
+        await until(() => {
+            try {
+                process.kill(pid, 0)
+                return false
+            } catch {
+                // no such process: it stopped
+                return true
+            }
+        })
+        await gone(url)
+    })
+
+    test(`${label}: sentry reads an issue and prints the lines of the project first`, async () => {
+        const frame = (file: string, inApp: boolean) => ({ filename: file, lineNo: 7, function: 'run', inApp, context: [[7, 'boom()']] })
+        const seen: (string | undefined)[][] = []
+        const answers: Record<string, unknown> = {
+            '/api/0/organizations/acme/shortids/WEB-1/': { groupId: '42' },
+            '/api/0/organizations/acme/issues/42/': { shortId: 'WEB-1', title: 'TypeError', status: 'unresolved', userCount: 3, count: '9' },
+            '/api/0/organizations/acme/issues/42/events/recommended/': {
+                eventID: 'e1',
+                entries: [
+                    { type: 'breadcrumbs', data: { values: [{ timestamp: 1764590000.5, category: 'ui', message: 'click' }] } },
+                    { type: 'exception', data: { values: [{ type: 'TypeError', value: 'x', stacktrace: { frames: [frame('lib.js', false), frame('app.js', true)] } }] } },
+                ],
+            },
+        }
+        const server = createServer((request, response) => {
+            seen.push([request.method, request.headers.authorization])
+            const body = answers[(request.url ?? '').split('?')[0] ?? '']
+            response.statusCode = body ? 200 : 404
+            response.end(JSON.stringify(body ?? {}))
+        })
+        await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve))
+        const env = { ...process.env, SENTRY_AUTH_TOKEN: 't', SENTRY_ORG: 'acme', SENTRY_URL: `http://127.0.0.1:${(server.address() as AddressInfo).port}` }
+        const file = path.join(root, 'plugins/sentry/skills/fix-sentry-issue/scripts/sentry.mts')
+        const run = (...args: string[]) =>
+            new Promise<{ code: unknown; stdout: string; stderr: string }>((resolve) => execFile(runtime, [file, ...args], { env }, (error, stdout, stderr) => resolve({ code: error?.code ?? 0, stdout, stderr })))
+        try {
+            const shown = await run('show', 'WEB-1')
+            assert.equal(shown.code, 0, shown.stderr)
+            assert.ok(shown.stdout.indexOf('* app.js:7') < shown.stdout.indexOf('lib.js:7'))
+            assert.match(shown.stdout, /> 7 boom\(\)/)
+            assert.match(shown.stdout, /2025-12-01 11:53 ui: click/)
+            assert.equal((await run('show', '7')).code, 1)
+            assert.ok(seen.every(([method, auth]) => method === 'GET' && auth === 'Bearer t'))
+        } finally {
+            server.close()
+        }
+    })
+}
