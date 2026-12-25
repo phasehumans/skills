@@ -31,11 +31,11 @@ En December Cloud, abre **Settings > Connections > Plugins**.
 Otros agentes:
 
 ```bash
-npx skills add phasehumans/skills
+npx skills add trydecember/skills
 ```
 
 Lee la documentación de [skills](https://trydecember.com/docs/skills) y [plugins](https://trydecember.com/docs/plugins) para saber más.
 
 ### Comentarios y errores
 
-Si encuentras un error o quieres una skill nueva, [abre un issue](https://github.com/phasehumans/skills/issues) o escribe a [team@trydecember.com](mailto:team@trydecember.com).
+Si encuentras un error o quieres una skill nueva, [abre un issue](https://github.com/trydecember/skills/issues) o escribe a [team@trydecember.com](mailto:team@trydecember.com).

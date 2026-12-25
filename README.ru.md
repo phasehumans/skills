@@ -31,11 +31,11 @@ december plugin install stripe
 Другие агенты:
 
 ```bash
-npx skills add phasehumans/skills
+npx skills add trydecember/skills
 ```
 
 Подробнее читайте в документации о [скиллах](https://trydecember.com/docs/skills) и [плагинах](https://trydecember.com/docs/plugins).
 
 ### Обратная связь и ошибки
 
-Нашли ошибку или хотите новый скилл? [Создайте issue](https://github.com/phasehumans/skills/issues) или напишите на [team@trydecember.com](mailto:team@trydecember.com).
+Нашли ошибку или хотите новый скилл? [Создайте issue](https://github.com/trydecember/skills/issues) или напишите на [team@trydecember.com](mailto:team@trydecember.com).

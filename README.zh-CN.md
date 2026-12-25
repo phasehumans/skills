@@ -31,11 +31,11 @@ december plugin install stripe
 其他智能体：
 
 ```bash
-npx skills add phasehumans/skills
+npx skills add trydecember/skills
 ```
 
 更多内容请阅读 [Skills](https://trydecember.com/docs/skills) 和[插件](https://trydecember.com/docs/plugins)文档。
 
 ### 反馈与问题报告
 
-发现问题或想要新的 Skill？欢迎[提交 Issue](https://github.com/phasehumans/skills/issues) 或发送邮件至 [team@trydecember.com](mailto:team@trydecember.com)。
+发现问题或想要新的 Skill？欢迎[提交 Issue](https://github.com/trydecember/skills/issues) 或发送邮件至 [team@trydecember.com](mailto:team@trydecember.com)。

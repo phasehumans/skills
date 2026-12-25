@@ -4,7 +4,7 @@
   "description": "Skills, plugins and connections for coding agents.",
   "homepage": "https://trydecember.com/docs/skills",
   "bugs": {
-    "url": "https://github.com/phasehumans/skills/issues"
+    "url": "https://github.com/trydecember/skills/issues"
   },
   "keywords": [
     "december",
@@ -29,7 +29,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/phasehumans/skills.git"
+    "url": "git+https://github.com/trydecember/skills.git"
   },
   "type": "module",
   "engines": {
