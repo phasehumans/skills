@@ -1,0 +1,9 @@
+{
+  "name": "gitlab",
+  "version": "1.0.0",
+  "description": "Issues, merge requests and pipelines",
+  "author": {
+    "name": "GitLab"
+  },
+  "homepage": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/"
+}

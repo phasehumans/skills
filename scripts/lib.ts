@@ -20,7 +20,13 @@ export type Manifest = {
     license?: string
 }
 /** december.json: what the marketplace of December shows */
-export type DecemberFile = { title: string; category: string; secrets?: { name: string; label: string }[] }
+export type DecemberFile = {
+    title: string
+    category: string
+    secrets?: { name: string; label: string }[]
+    /** the servers of .mcp.json that the user signs in to in the browser (OAuth), with no key */
+    signIn?: string[]
+}
 export type Plugin = {
     name: string
     dir: string

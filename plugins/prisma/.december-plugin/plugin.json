@@ -1,0 +1,9 @@
+{
+  "name": "prisma",
+  "version": "1.0.0",
+  "description": "Postgres databases and backups",
+  "author": {
+    "name": "Prisma"
+  },
+  "homepage": "https://www.prisma.io/docs/ai/tools/mcp-server"
+}

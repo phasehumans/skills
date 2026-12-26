@@ -1,0 +1,9 @@
+{
+  "name": "notion",
+  "version": "1.0.0",
+  "description": "Pages, databases and search",
+  "author": {
+    "name": "Notion"
+  },
+  "homepage": "https://developers.notion.com/docs/get-started-with-mcp"
+}

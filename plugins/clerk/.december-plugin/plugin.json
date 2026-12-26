@@ -1,0 +1,9 @@
+{
+  "name": "clerk",
+  "version": "1.0.0",
+  "description": "Apps, users and organizations",
+  "author": {
+    "name": "Clerk"
+  },
+  "homepage": "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server"
+}

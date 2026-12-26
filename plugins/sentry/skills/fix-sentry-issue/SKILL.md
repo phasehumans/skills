@@ -10,7 +10,9 @@ Sentry tells you what happened to real people. It does not tell you why. The why
 
 ## Get the data
 
-Needs `SENTRY_AUTH_TOKEN` with the scopes `event:read` and `org:read`, and `SENTRY_ORG`. For a company server or the EU region, set `SENTRY_URL`, for example `https://de.sentry.io`.
+If you have the Sentry tools, use them: find the issue, then read its latest event. If you do not, use the script.
+
+The script needs `SENTRY_AUTH_TOKEN` with the scopes `event:read` and `org:read`, and `SENTRY_ORG`. For a company server or the EU region, set `SENTRY_URL`, for example `https://de.sentry.io`.
 
 ```bash
 bun scripts/sentry.mts list --project <slug> --period 7d   # unresolved, most users first

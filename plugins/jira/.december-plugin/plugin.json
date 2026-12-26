@@ -1,0 +1,9 @@
+{
+  "name": "jira",
+  "version": "1.0.0",
+  "description": "Issues, projects and sprints",
+  "author": {
+    "name": "Atlassian"
+  },
+  "homepage": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/"
+}

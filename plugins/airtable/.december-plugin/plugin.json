@@ -1,0 +1,9 @@
+{
+  "name": "airtable",
+  "version": "1.0.0",
+  "description": "Bases, tables and records",
+  "author": {
+    "name": "Airtable"
+  },
+  "homepage": "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+}

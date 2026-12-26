@@ -1,0 +1,9 @@
+{
+  "name": "mixpanel",
+  "version": "1.0.0",
+  "description": "Events, funnels and reports",
+  "author": {
+    "name": "Mixpanel"
+  },
+  "homepage": "https://docs.mixpanel.com/docs/features/mcp"
+}

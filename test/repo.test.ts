@@ -45,6 +45,19 @@ test('each secret that a server reads is in the plugin', () => {
     }
 })
 
+test('a server with a browser sign-in is hosted, and has no key', () => {
+    for (const { name, december, mcpServers } of plugins) {
+        const servers = december.signIn ?? []
+        assert.ok(servers.length <= 1, `${name}: one sign-in for each plugin`)
+        for (const server of servers) {
+            const config = mcpServers[server] as { type?: string; url?: string; headers?: unknown } | undefined
+            assert.equal(config?.type, 'http', `${name}: ${server}`)
+            assert.match(config?.url ?? '', /^https:\/\//, `${name}: ${server}`)
+            assert.equal(config?.headers, undefined, `${name}: ${server}`)
+        }
+    }
+})
+
 test('our skills follow the format, with no warnings', () => {
     for (const { skills } of plugins) {
         for (const skill of skills.filter((item) => item.dir && !item.from)) {

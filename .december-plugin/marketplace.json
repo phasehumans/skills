@@ -20,6 +20,17 @@
       "source": "./plugins/adyen"
     },
     {
+      "name": "airtable",
+      "description": "Bases, tables and records",
+      "version": "1.0.0",
+      "author": {
+        "name": "Airtable"
+      },
+      "category": "Databases",
+      "homepage": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
+      "source": "./plugins/airtable"
+    },
+    {
       "name": "appwrite",
       "description": "Databases, users and storage",
       "version": "1.0.0",
@@ -152,6 +163,17 @@
       "source": "./plugins/buildkite"
     },
     {
+      "name": "calendly",
+      "description": "Event types, bookings and free times",
+      "version": "1.0.0",
+      "author": {
+        "name": "Calendly"
+      },
+      "category": "Work & chat",
+      "homepage": "https://developer.calendly.com/calendly-mcp-server",
+      "source": "./plugins/calendly"
+    },
+    {
       "name": "chrome-devtools",
       "description": "Debug and profile pages",
       "version": "1.0.0",
@@ -172,6 +194,17 @@
       "category": "Monitoring",
       "homepage": "https://docs-xcor.paloaltonetworks.com/integrate/mcp-server/authenticate",
       "source": "./plugins/chronosphere"
+    },
+    {
+      "name": "clerk",
+      "description": "Apps, users and organizations",
+      "version": "1.0.0",
+      "author": {
+        "name": "Clerk"
+      },
+      "category": "Cloud & deploys",
+      "homepage": "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server",
+      "source": "./plugins/clerk"
     },
     {
       "name": "clickhouse",
@@ -227,6 +260,17 @@
       "category": "Skills",
       "homepage": "https://trydecember.com/docs/skills/",
       "source": "./plugins/code-quality"
+    },
+    {
+      "name": "confluence",
+      "description": "Pages, spaces and search",
+      "version": "1.0.0",
+      "author": {
+        "name": "Atlassian"
+      },
+      "category": "Work & chat",
+      "homepage": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/",
+      "source": "./plugins/confluence"
     },
     {
       "name": "contentful",
@@ -424,6 +468,17 @@
       "source": "./plugins/github"
     },
     {
+      "name": "gitlab",
+      "description": "Issues, merge requests and pipelines",
+      "version": "1.0.0",
+      "author": {
+        "name": "GitLab"
+      },
+      "category": "Code & CI",
+      "homepage": "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/",
+      "source": "./plugins/gitlab"
+    },
+    {
       "name": "google-maps",
       "description": "Places, routes and geocoding",
       "version": "1.0.0",
@@ -499,6 +554,17 @@
       "category": "Work & chat",
       "homepage": "https://developers.intercom.com/docs/guides/mcp",
       "source": "./plugins/intercom"
+    },
+    {
+      "name": "jira",
+      "description": "Issues, projects and sprints",
+      "version": "1.0.0",
+      "author": {
+        "name": "Atlassian"
+      },
+      "category": "Work & chat",
+      "homepage": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/",
+      "source": "./plugins/jira"
     },
     {
       "name": "linear",
@@ -609,6 +675,28 @@
       "source": "./plugins/metabase"
     },
     {
+      "name": "miro",
+      "description": "Boards, diagrams and notes",
+      "version": "1.0.0",
+      "author": {
+        "name": "Miro"
+      },
+      "category": "Work & chat",
+      "homepage": "https://developers.miro.com/docs/miro-mcp",
+      "source": "./plugins/miro"
+    },
+    {
+      "name": "mixpanel",
+      "description": "Events, funnels and reports",
+      "version": "1.0.0",
+      "author": {
+        "name": "Mixpanel"
+      },
+      "category": "Monitoring",
+      "homepage": "https://docs.mixpanel.com/docs/features/mcp",
+      "source": "./plugins/mixpanel"
+    },
+    {
       "name": "mongodb",
       "description": "Documents, collections and Atlas",
       "version": "1.0.0",
@@ -662,6 +750,17 @@
       "category": "Monitoring",
       "homepage": "https://docs.newrelic.com/docs/agentic-ai/mcp/setup/",
       "source": "./plugins/new-relic"
+    },
+    {
+      "name": "notion",
+      "description": "Pages, databases and search",
+      "version": "1.0.0",
+      "author": {
+        "name": "Notion"
+      },
+      "category": "Work & chat",
+      "homepage": "https://developers.notion.com/docs/get-started-with-mcp",
+      "source": "./plugins/notion"
     },
     {
       "name": "parallel",
@@ -801,6 +900,17 @@
       ]
     },
     {
+      "name": "prisma",
+      "description": "Postgres databases and backups",
+      "version": "1.0.0",
+      "author": {
+        "name": "Prisma"
+      },
+      "category": "Databases",
+      "homepage": "https://www.prisma.io/docs/ai/tools/mcp-server",
+      "source": "./plugins/prisma"
+    },
+    {
       "name": "productivity",
       "description": "Learn, write and set things up",
       "version": "1.0.0",
@@ -935,12 +1045,12 @@
     {
       "name": "sentry",
       "description": "Issues, stack traces and fixes",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": {
         "name": "December"
       },
       "category": "Monitoring",
-      "homepage": "https://docs.sentry.io/api/",
+      "homepage": "https://docs.sentry.io/product/sentry-mcp/",
       "source": "./plugins/sentry"
     },
     {
@@ -1071,6 +1181,17 @@
       "category": "Cloud & deploys",
       "homepage": "https://github.com/hashicorp/terraform-mcp-server",
       "source": "./plugins/terraform"
+    },
+    {
+      "name": "todoist",
+      "description": "Tasks, projects and due dates",
+      "version": "1.0.0",
+      "author": {
+        "name": "Doist"
+      },
+      "category": "Work & chat",
+      "homepage": "https://developer.todoist.com/api/v1/",
+      "source": "./plugins/todoist"
     },
     {
       "name": "upstash",

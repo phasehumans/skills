@@ -1,0 +1,9 @@
+{
+  "name": "todoist",
+  "version": "1.0.0",
+  "description": "Tasks, projects and due dates",
+  "author": {
+    "name": "Doist"
+  },
+  "homepage": "https://developer.todoist.com/api/v1/"
+}

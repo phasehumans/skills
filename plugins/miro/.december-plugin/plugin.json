@@ -1,0 +1,9 @@
+{
+  "name": "miro",
+  "version": "1.0.0",
+  "description": "Boards, diagrams and notes",
+  "author": {
+    "name": "Miro"
+  },
+  "homepage": "https://developers.miro.com/docs/miro-mcp"
+}
