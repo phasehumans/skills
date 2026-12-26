@@ -220,7 +220,7 @@
     {
       "name": "code-quality",
       "description": "Refactor, explain and security review",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "December"
       },
@@ -297,7 +297,7 @@
     {
       "name": "december",
       "description": "The skills of every December session",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "December"
       },
